@@ -1,0 +1,504 @@
+body {
+    margin: 0;
+    background-image: url("images/img.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    /* background-color: #E8EFE8; */
+}
+
+/* Logo container */
+
+.container {
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    gap: 20px;
+    width: 100%;
+    min-height: 128px;
+    height: auto;
+    padding: 10px 30px;
+    box-sizing: border-box;
+}
+
+/* Logo */
+.logo {
+    width: 100%;
+    max-width: 100px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Website title */
+.site-title h1 {
+    font-size: 28px;
+    color: #2F4F46;
+    margin: 0;
+}
+
+.site-title p {
+    font-size: 16px;
+    color: #2F4F46;
+    margin: 8px 0;
+}
+
+.site-title span {
+    font-size: 14px;
+    color: #2F4F46;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+    .container {
+        gap: 12px;
+        padding: 10px 15px;
+    }
+
+    .logo {
+        max-width: 65px;
+    }
+
+    .site-title h1 {
+        font-size: 19px;
+    }
+
+    .site-title p {
+        font-size: 12px;
+    }
+
+    .site-title span {
+        font-size: 11px;
+    }
+}
+
+.navigation {
+    border: 2px solid black;
+    width: 100%;
+    min-height: 110px;
+    height: auto;
+    border-radius: 20px;
+    background-color: #2F4F46;
+    margin-top: 14px;
+}
+
+.container1 {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+
+
+}
+
+.text1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 176px;
+    width: 100%;
+    padding: 36px;
+    box-sizing: border-box;
+}
+
+.text1 a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    text-decoration: none;
+    color: rgb(239, 237, 237);
+    font-size: 20px;
+}
+
+.text1 a i {
+    font-size: 20px;
+}
+
+.text1 a:hover {
+    color: #D5E1D8;
+}
+
+@media (max-width: 700px) {
+
+    .navigation {
+        min-height: auto;
+        height: auto;
+    }
+
+    .text1 {
+        gap: 20px;
+        padding: 20px 10px;
+    }
+
+    .text1 a {
+        font-size: 16px;
+        gap: 7px;
+    }
+
+    .text1 a i {
+        font-size: 17px;
+    }
+}
+/* process box css */
+.process {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+    width: 100%;
+    max-width: 850px;
+    box-sizing: border-box;
+}
+
+.step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    min-width: 0;
+    flex-shrink: 0;
+}
+
+.circle {
+    width: 40px;
+    height: 40px;
+    border: 2px solid #2F4F46;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #2F4F46;
+    background-color: white;
+    font-weight: bold;
+    box-sizing: border-box;
+}
+
+.step p {
+    margin: 8px 0 0;
+    font-size: 14px;
+}
+
+.line {
+    height: 4px;
+    background-color: #b7c7bd;
+    flex: 1;
+    min-width: 0;
+    margin-bottom: 25px;
+}
+
+.step.active .circle {
+    background-color: #2F4F46;
+    color: white;
+}
+
+.step.active p {
+    color: #2F4F46;
+    font-weight: bold;
+}
+
+/* Responsive process bar */
+@media (max-width: 500px) {
+    .process {
+        gap: 5px;
+        padding: 15px 8px;
+    }
+
+    .circle {
+        width: 32px;
+        height: 32px;
+        font-size: 12px;
+    }
+
+    .step p {
+        font-size: 11px;
+    }
+
+    .line {
+        min-width: 0;
+    }
+}
+
+.boxes {
+    display: flex;
+    gap: 30px;
+    padding: 0 30px;
+    margin-top: 59px;
+}
+
+
+/* box1 all elemnts and coding only adhar card text box css is up! */
+.box1 {
+    background-color: #FFFFFF;
+    border: 2px solid black;
+    width: 47%;
+    min-height: 774px;
+    height: auto;
+    color: rgb(47, 79, 70);
+    box-sizing: border-box;
+    margin: 121px auto 0;
+    margin: 59px 42px;
+    border-radius: 20px;
+    padding-left: 22px;
+    padding-top: 33px;
+    font-weight: 350;
+}
+
+.box1 form {
+    line-height: 22px;
+    color: rgb(47, 79, 70);
+    font-size: 24px;
+    font-weight: 550;
+}
+
+.box {
+    background-color: #FFFFFF;
+    border: 2px solid black;
+    width: 47%;
+    min-height: 774px;
+    height: auto;
+    color: rgb(47, 79, 70);
+    box-sizing: border-box;
+    margin: 121px auto 0;
+    margin: 59px 42px;
+    border-radius: 20px;
+    padding-left: 22px;
+
+    padding-right: 22px;
+    font-weight: 350;
+
+
+}
+
+.box span {
+    font-size: 24px;
+    color: black;
+
+    color: rgb(47, 79, 70);
+}
+
+.box form {
+    line-height: 22px;
+    color: rgb(47, 79, 70);
+    font-size: 24px;
+    font-weight: 550;
+
+
+}
+
+textarea {
+    width: 100%;
+    max-width: 600px;
+    height: 200px;
+    padding: 15px;
+    font-size: 24px;
+    box-sizing: border-box;
+    resize: vertical;
+}
+
+#name,
+
+#dob,
+#email,
+#mobile,
+#adc {
+    width: 100%;
+    max-width: 769px;
+    height: 58px;
+    font-size: 20px;
+    box-sizing: border-box;
+    border-radius: 20px;
+    background-color: #F8FAF8;
+    font-weight: 500;
+
+}
+
+#city {
+    width: 100%;
+    max-width: 232px;
+    height: 58px;
+
+    font-size: 20px;
+    color: #2F4F46;
+
+    box-sizing: border-box;
+    border-radius: 20px;
+    background-color: #F8FAF8;
+
+    padding: 10px;
+}
+
+@media (max-width: 700px) {
+
+    .boxes {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .box,
+    .box1 {
+        width: 90%;
+        max-width: 600px;
+        margin: 0;
+        box-sizing: border-box;
+    }
+}
+
+.next-button {
+    width: 90%;
+    height: 62px;
+    background-color: #2F4F46;
+    color: rgb(239, 237, 237);
+    border: none;
+    border-radius: 16px;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+.next-button1 {
+    width: 90%;
+    height: 62px;
+    background-color: #2F4F46;
+    color: white;
+    border: none;
+    border-radius: 16px;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+
+/* Dropdown list */
+
+.address-row {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+
+
+.address-field {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 200px;
+    min-width: 0;
+}
+
+.address-row2 {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 10px;
+    flex-wrap: wrap;
+     font-size: 24px;
+    color: rgb(47, 79, 70);
+    font-weight: 550;
+    line-height: 22px;
+}
+
+.address-field2 {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 200px;
+    min-width: 0;
+}
+
+#city,
+#district,
+#State,
+#pin,
+#religion,
+#voter {
+    width: 100%;
+    max-width: 100%;
+    height: 58px;
+    font-size: 20px;
+    color: #2F4F46;
+    box-sizing: border-box;
+    border-radius: 20px;
+    background-color: #F8FAF8;
+    padding: 15px;
+}
+document number
+.documentnumber{
+    font-size:20px;
+}
+
+
+/* upload photo css */
+#photo {
+    width: 100%;
+    max-width: 600px;
+    font-size: 18px;
+    color: #2F4F46;
+    background-color: #F8FAF8;
+    border: 1px solid #2F4F46;
+    border-radius: 12px;
+    padding: 12px;
+    box-sizing: border-box;
+}
+#file-list {
+    font-size: 16px;
+    color: #2F4F46;
+    overflow-wrap: anywhere;
+}
+
+/* Responsive for small screens */
+@media (max-width: 600px) {
+    #photo {
+        width: 100%;
+        max-width: 100%;
+        font-size: 14px;
+        padding: 8px;
+    }
+}
+
+.address-row3 {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.address-field3 {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 200px;
+    min-width: 0;
+}
+
+/* document choice */
+.document-radio {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 20px;
+    row-gap: 20px;
+    align-items: center;
+}
+
+.document-heading {
+    grid-column: 1 / -1;
+}
+
+.document-radio label {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+/* previous button css */
+.previous-button1 {
+    width: 90%;
+    height: 62px;
+    background-color: #dee4e2;
+    color: rgb(8, 8, 8);
+    border: none;
+    border-radius: 16px;
+    font-size: 27px;
+    cursor: pointer;
+}

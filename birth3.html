@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Birth Certificate - Documents</title>
+
+    <link rel="stylesheet" href="birth3.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header-container">
+
+        <img src="logo.png" class="logo" alt="Government Logo">
+
+        <div class="site-title">
+            <h1>Government Service Portal</h1>
+            <p>A Simple and Secure Digital Service Platform</p>
+            <span>सत्यमेव जयते</span>
+        </div>
+
+    </header>
+
+
+    <!-- NAVIGATION -->
+
+    <nav class="navigation">
+
+        <div class="container1">
+
+            <div class="text1">
+
+                <a href="index.html">
+                    <i class="fa-solid fa-house"></i>
+                    Home
+                </a>
+
+                <a href="about.html">
+                    <i class="fa-solid fa-circle-info"></i>
+                    About
+                </a>
+
+                <a href="service.html">
+                    <i class="fa-solid fa-landmark"></i>
+                    Services
+                </a>
+
+                <a href="complaint-category.html">
+                    <i class="fa-solid fa-file-circle-exclamation"></i>
+                    Complaints
+                </a>
+
+                <a href="guideline.html">
+                    <i class="fa-solid fa-book-open"></i>
+                    Guidelines
+                </a>
+
+                <a href="contact.html">
+                    <i class="fa-solid fa-envelope"></i>
+                    Contact
+                </a>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- PROCESS BAR -->
+
+    <div class="process">
+
+        <div class="step active">
+            <div class="circle">1</div>
+            <span>Selection</span>
+        </div>
+
+        <div class="line active-line"></div>
+
+        <div class="step active">
+            <div class="circle">2</div>
+            <span>Birth Details</span>
+        </div>
+
+        <div class="line active-line"></div>
+
+        <div class="step active">
+            <div class="circle">3</div>
+            <span>Documents</span>
+        </div>
+
+        <div class="line"></div>
+
+        <div class="step">
+            <div class="circle">4</div>
+            <span>Confirmation</span>
+        </div>
+
+        <div class="line"></div>
+
+        <div class="step">
+            <div class="circle">5</div>
+            <span>Complete</span>
+        </div>
+
+    </div>
+
+
+    <!-- PAGE HEADING -->
+
+    <div class="box">
+
+        <h1>Birth Certificate Documents</h1>
+
+        <span>
+            Upload the required documents and provide the necessary declaration.
+        </span>
+
+    </div>
+
+
+    <!-- FORM -->
+
+    <form id="birthForm3">
+
+        <div class="boxes">
+
+
+            <!-- LEFT BOX -->
+
+            <div class="container">
+
+                <h2>Required Documents</h2>
+
+                <label for="identityProof">
+                    Identity Proof
+                </label>
+
+                <select id="identityProof" required>
+
+                    <option value="">
+                        Select Identity Proof
+                    </option>
+
+                    <option value="Aadhaar Card">
+                        Aadhaar Card
+                    </option>
+
+                    <option value="Passport">
+                        Passport
+                    </option>
+
+                    <option value="Voter ID">
+                        Voter ID
+                    </option>
+
+                    <option value="Driving Licence">
+                        Driving Licence
+                    </option>
+
+                </select>
+
+
+                <label for="addressProof">
+                    Address Proof
+                </label>
+
+                <select id="addressProof" required>
+
+                    <option value="">
+                        Select Address Proof
+                    </option>
+
+                    <option value="Aadhaar Card">
+                        Aadhaar Card
+                    </option>
+
+                    <option value="Passport">
+                        Passport
+                    </option>
+
+                    <option value="Voter ID">
+                        Voter ID
+                    </option>
+
+                    <option value="Electricity Bill">
+                        Electricity Bill
+                    </option>
+
+                    <option value="Bank Statement">
+                        Bank Statement
+                    </option>
+
+                </select>
+
+
+                <label for="birthProof">
+                    Proof of Birth
+                </label>
+
+                <select id="birthProof" required>
+
+                    <option value="">
+                        Select Birth Proof
+                    </option>
+
+                    <option value="Hospital Birth Record">
+                        Hospital Birth Record
+                    </option>
+
+                    <option value="Discharge Certificate">
+                        Discharge Certificate
+                    </option>
+
+                    <option value="Medical Record">
+                        Medical Record
+                    </option>
+
+                    <option value="Other">
+                        Other
+                    </option>
+
+                </select>
+
+
+                <label for="parentProof">
+                    Parent Identity Proof
+                </label>
+
+                <select id="parentProof" required>
+
+                    <option value="">
+                        Select Parent Proof
+                    </option>
+
+                    <option value="Aadhaar Card">
+                        Aadhaar Card
+                    </option>
+
+                    <option value="Passport">
+                        Passport
+                    </option>
+
+                    <option value="Voter ID">
+                        Voter ID
+                    </option>
+
+                    <option value="Driving Licence">
+                        Driving Licence
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- RIGHT BOX -->
+
+            <div class="container">
+
+                <h2>Document Upload & Declaration</h2>
+
+
+                <label for="identityFile">
+                    Upload Identity Proof
+                </label>
+
+                <input type="file"
+                       id="identityFile"
+                       accept=".pdf,.jpg,.jpeg,.png"
+                       required>
+
+
+                <label for="addressFile">
+                    Upload Address Proof
+                </label>
+
+                <input type="file"
+                       id="addressFile"
+                       accept=".pdf,.jpg,.jpeg,.png"
+                       required>
+
+
+                <label for="birthFile">
+                    Upload Birth Proof
+                </label>
+
+                <input type="file"
+                       id="birthFile"
+                       accept=".pdf,.jpg,.jpeg,.png"
+                       required>
+
+
+                <label for="parentFile">
+                    Upload Parent Identity Proof
+                </label>
+
+                <input type="file"
+                       id="parentFile"
+                       accept=".pdf,.jpg,.jpeg,.png"
+                       required>
+
+
+                <label for="photo">
+                    Upload Photograph
+                </label>
+
+                <input type="file"
+                       id="photo"
+                       accept=".jpg,.jpeg,.png"
+                       required>
+
+
+                <div class="declaration">
+
+                    <input type="checkbox"
+                           id="declaration"
+                           required>
+
+                    <label for="declaration">
+                        I declare that the information and documents
+                        provided by me are true and correct.
+                    </label>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- BUTTONS -->
+
+        <div class="button-container">
+
+            <button type="button"
+                    class="my-button"
+                    onclick="window.location.href='birth2.html'">
+                Previous
+            </button>
+
+            <button type="submit"
+                    class="my-button">
+                Next
+            </button>
+
+        </div>
+
+    </form>
+
+
+    <script src="birth3.js"></script>
+
+</body>
+
+</html>

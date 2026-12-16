@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Birth Certificate - Confirmation</title>
+
+    <link rel="stylesheet" href="birth4.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header-container">
+
+        <img src="logo.png" class="logo" alt="Government Logo">
+
+        <div class="site-title">
+            <h1>Government Service Portal</h1>
+            <p>A Simple and Secure Digital Service Platform</p>
+            <span>सत्यमेव जयते</span>
+        </div>
+
+    </header>
+
+
+    <!-- NAVIGATION -->
+
+    <nav class="navigation">
+
+        <div class="container1">
+
+            <div class="text1">
+
+                <a href="index.html">
+                    <i class="fa-solid fa-house"></i>
+                    Home
+                </a>
+
+                <a href="about.html">
+                    <i class="fa-solid fa-circle-info"></i>
+                    About
+                </a>
+
+                <a href="service.html">
+                    <i class="fa-solid fa-landmark"></i>
+                    Services
+                </a>
+
+                <a href="complaint-category.html">
+                    <i class="fa-solid fa-file-circle-exclamation"></i>
+                    Complaints
+                </a>
+
+                <a href="guideline.html">
+                    <i class="fa-solid fa-book-open"></i>
+                    Guidelines
+                </a>
+
+                <a href="contact.html">
+                    <i class="fa-solid fa-envelope"></i>
+                    Contact
+                </a>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- PROCESS BAR -->
+
+    <div class="process">
+
+        <div class="step active">
+            <div class="circle">1</div>
+            <span>Selection</span>
+        </div>
+
+        <div class="line active-line"></div>
+
+        <div class="step active">
+            <div class="circle">2</div>
+            <span>Birth Details</span>
+        </div>
+
+        <div class="line active-line"></div>
+
+        <div class="step active">
+            <div class="circle">3</div>
+            <span>Documents</span>
+        </div>
+
+        <div class="line active-line"></div>
+
+        <div class="step active">
+            <div class="circle">4</div>
+            <span>Confirmation</span>
+        </div>
+
+        <div class="line"></div>
+
+        <div class="step">
+            <div class="circle">5</div>
+            <span>Complete</span>
+        </div>
+
+    </div>
+
+
+    <!-- PAGE HEADING -->
+
+    <div class="box">
+
+        <h1>Declaration & Final Confirmation</h1>
+
+        <span>
+            Check the information and accept the declaration before submitting your application.
+        </span>
+
+    </div>
+
+
+    <!-- FORM -->
+
+    <form id="birthForm4">
+
+        <div class="boxes">
+
+
+            <!-- LEFT BOX -->
+
+            <div class="container">
+
+                <h2>Application Checklist</h2>
+
+                <div class="check-item">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    <span>
+                        Birth details have been entered correctly.
+                    </span>
+
+                </div>
+
+
+                <div class="check-item">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    <span>
+                        Parent and contact details have been provided.
+                    </span>
+
+                </div>
+
+
+                <div class="check-item">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    <span>
+                        Required documents have been selected.
+                    </span>
+
+                </div>
+
+
+                <div class="check-item">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    <span>
+                        Required documents have been uploaded.
+                    </span>
+
+                </div>
+
+
+                <div class="important">
+
+                    <h3>Important</h3>
+
+                    <p>
+                        Please carefully check all the information and documents
+                        before submitting your birth certificate application.
+                    </p>
+
+                    <p>
+                        Once submitted, keep your application details safely
+                        for future reference.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT BOX -->
+
+            <div class="container">
+
+                <h2>Declaration</h2>
+
+
+                <div class="declaration">
+
+                    <input type="checkbox"
+                           id="declaration1">
+
+                    <label for="declaration1">
+
+                        I confirm that the information provided in this
+                        application is correct and complete to the best
+                        of my knowledge.
+
+                    </label>
+
+                </div>
+
+
+                <div class="declaration">
+
+                    <input type="checkbox"
+                           id="declaration2">
+
+                    <label for="declaration2">
+
+                        I confirm that the documents submitted with this
+                        application are valid and belong to the applicant
+                        or concerned parent/guardian.
+
+                    </label>
+
+                </div>
+
+
+                <label for="place">
+                    Place
+                </label>
+
+                <input type="text"
+                       id="place"
+                       placeholder="Enter place">
+
+
+                <label for="date">
+                    Date
+                </label>
+
+                <input type="date"
+                       id="date">
+
+            </div>
+
+        </div>
+
+
+        <!-- BUTTONS -->
+
+        <div class="button-container">
+
+            <button type="button"
+                    class="my-button"
+                    onclick="window.location.href='birth3.html'">
+                Previous
+            </button>
+
+            <button type="submit"
+                    class="my-button">
+                Submit Application
+            </button>
+
+        </div>
+
+    </form>
+
+
+    <script src="birth4.js"></script>
+
+</body>
+
+</html>

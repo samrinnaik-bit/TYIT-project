@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ration Card - Family Details</title>
+
+    <link rel="stylesheet" href="ra2.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header class="header-container">
+
+        <img src="logo.png"
+            alt="Government Logo"
+            class="logo">
+
+        <div class="site-title">
+
+            <h1>Government Service Portal</h1>
+
+            <p>A Simple and Secure Digital Service Platform</p>
+
+            <span>सत्यमेव जयते</span>
+
+        </div>
+
+    </header>
+
+
+    <!-- Navigation -->
+
+    <nav class="navigation">
+
+        <div class="text1">
+
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+                Home
+            </a>
+
+            <a href="about.html">
+                <i class="fa-solid fa-circle-info"></i>
+                About
+            </a>
+
+            <a href="service.html">
+                <i class="fa-solid fa-landmark"></i>
+                Services
+            </a>
+
+            <a href="complaint-category.html">
+                <i class="fa-solid fa-file-circle-exclamation"></i>
+                Complaints
+            </a>
+
+            <a href="guideline.html">
+                <i class="fa-solid fa-book-open"></i>
+                Guidelines
+            </a>
+
+            <a href="contact.html">
+                <i class="fa-solid fa-envelope"></i>
+                Contact
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Process Bar -->
+
+    <div class="process">
+
+        <div class="step active">
+            <div class="circle">1</div>
+            <span>Application</span>
+        </div>
+
+        <div class="line active-line"></div>
+
+        <div class="step active">
+            <div class="circle">2</div>
+            <span>Family Details</span>
+        </div>
+
+        <div class="line"></div>
+
+        <div class="step">
+            <div class="circle">3</div>
+            <span>Documents</span>
+        </div>
+
+        <div class="line"></div>
+
+        <div class="step">
+            <div class="circle">4</div>
+            <span>Review</span>
+        </div>
+
+        <div class="line"></div>
+
+        <div class="step">
+            <div class="circle">5</div>
+            <span>Complete</span>
+        </div>
+
+    </div>
+
+
+    <!-- Heading -->
+
+    <div class="heading">
+
+        <h1>Family Details</h1>
+
+        <p>
+            Enter the details of the family members to be included in the ration card.
+        </p>
+
+    </div>
+
+
+    <!-- Form -->
+
+    <form id="raForm2">
+
+        <div class="boxes">
+
+
+            <!-- Left Box -->
+
+            <div class="box">
+
+                <h2>Family Information</h2>
+
+
+                <label for="familyType">
+                    Type of Ration Card
+                </label>
+
+                <select id="familyType" required>
+
+                    <option value="">
+                        Select Ration Card Type
+                    </option>
+
+                    <option value="Priority Household">
+                        Priority Household
+                    </option>
+
+                    <option value="Antyodaya Anna Yojana">
+                        Antyodaya Anna Yojana
+                    </option>
+
+                    <option value="Other">
+                        Other
+                    </option>
+
+                </select>
+
+
+                <label for="familyMembers">
+                    Number of Family Members
+                </label>
+
+                <input type="number"
+                    id="familyMembers"
+                    min="1"
+                    max="20"
+                    placeholder="Enter number of members"
+                    required>
+
+
+                <label for="headRelation">
+                    Applicant's Relation with Family Head
+                </label>
+
+                <select id="headRelation" required>
+
+                    <option value="">
+                        Select Relation
+                    </option>
+
+                    <option value="Self">
+                        Self
+                    </option>
+
+                    <option value="Spouse">
+                        Spouse
+                    </option>
+
+                    <option value="Son">
+                        Son
+                    </option>
+
+                    <option value="Daughter">
+                        Daughter
+                    </option>
+
+                    <option value="Other">
+                        Other
+                    </option>
+
+                </select>
+
+
+                <label for="annualIncome">
+                    Annual Family Income
+                </label>
+
+                <input type="number"
+                    id="annualIncome"
+                    min="0"
+                    placeholder="Enter annual family income"
+                    required>
+
+
+                <label for="occupation">
+                    Family Head's Occupation
+                </label>
+
+                <input type="text"
+                    id="occupation"
+                    placeholder="Enter occupation"
+                    required>
+
+            </div>
+
+
+            <!-- Right Box -->
+
+            <div class="box">
+
+                <h2>Family Member Details</h2>
+
+
+                <label for="memberName">
+                    Family Member Name
+                </label>
+
+                <input type="text"
+                    id="memberName"
+                    placeholder="Enter family member name"
+                    required>
+
+
+                <label for="memberRelation">
+                    Relationship with Applicant
+                </label>
+
+                <select id="memberRelation" required>
+
+                    <option value="">
+                        Select Relationship
+                    </option>
+
+                    <option value="Self">
+                        Self
+                    </option>
+
+                    <option value="Spouse">
+                        Spouse
+                    </option>
+
+                    <option value="Father">
+                        Father
+                    </option>
+
+                    <option value="Mother">
+                        Mother
+                    </option>
+
+                    <option value="Son">
+                        Son
+                    </option>
+
+                    <option value="Daughter">
+                        Daughter
+                    </option>
+
+                    <option value="Brother">
+                        Brother
+                    </option>
+
+                    <option value="Sister">
+                        Sister
+                    </option>
+
+                    <option value="Other">
+                        Other
+                    </option>
+
+                </select>
+
+
+                <label for="memberDob">
+                    Date of Birth
+                </label>
+
+                <input type="date"
+                    id="memberDob"
+                    required>
+
+
+                <label>
+                    Gender
+                </label>
+
+                <div class="radio-group">
+
+                    <label>
+                        <input type="radio"
+                            name="memberGender"
+                            value="Male"
+                            required>
+                        Male
+                    </label>
+
+                    <label>
+                        <input type="radio"
+                            name="memberGender"
+                            value="Female">
+                        Female
+                    </label>
+
+                    <label>
+                        <input type="radio"
+                            name="memberGender"
+                            value="Other">
+                        Other
+                    </label>
+
+                </div>
+
+
+                <label for="memberAadhaar">
+                    Aadhaar Number
+                </label>
+
+                <input type="text"
+                    id="memberAadhaar"
+                    maxlength="12"
+                    placeholder="Enter 12-digit Aadhaar number"
+                    required>
+
+            </div>
+
+        </div>
+
+
+        <!-- Buttons -->
+
+        <div class="button-container">
+
+            <button type="button"
+                class="previous-button"
+                onclick="window.location.href='ra1.html'">
+
+                Previous
+
+            </button>
+
+
+            <button type="submit"
+                class="next-button">
+
+                Next
+
+            </button>
+
+        </div>
+
+    </form>
+
+
+    <script src="ra2.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="step2.css">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+
+        <link rel="stylesheet" href="voter2.css">
+
+        <!-- Font Awesome icons -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    </head>
+
+
+ 
+
+<body>
+    <!-- start of logo part -->
+    <div class="container">
+        <img src="logo.png" alt="error
+      " class="logo">
+        <div class="site-title">
+            <h1>Government Service Portal</h1>
+            <p>A Simple and Secure Digital Service Platform</p>
+            <span>सत्यमेव जयते</span>
+        </div>
+    </div>
+    <!--  end of logo and statemnt  -->
+    <div class="navigation">
+        <nav>
+            <div class="text1">
+
+                <a href="index.html">
+                    <i class="fa-solid fa-house"></i>
+                    Home
+                </a>
+
+                <a href="about.html">
+                    <i class="fa-solid fa-circle-info"></i>
+                    About
+                </a>
+
+                <a href="service.html">
+                    <i class="fa-solid fa-landmark"></i>
+                    Services
+                </a>
+
+                <a href="complaint-category.html">
+                    <i class="fa-solid fa-file-circle-exclamation"></i>
+                    Complaints
+                </a>
+
+                <a href="guideline.html">
+                    <i class="fa-solid fa-book-open"></i>
+                    Guidelines
+                </a>
+
+                <a href="contact.html">
+                    <i class="fa-solid fa-envelope"></i>
+                    Contact
+                </a>
+
+            </div>
+        </nav>
+    </div>
+    <!-- End Of Navigation -->
+    <!-- Start Of Navigation -->
+    <div class="container1">
+
+        <div class="process">
+            <div class="step active">
+                <div class="circle">1</div>
+                <p>Application</p>
+            </div>
+
+            <div class="line"></div>
+
+
+            <div class="step active">
+                <div class="circle">2</div>
+                <p>Additional Details</p>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="step">
+                <div class="circle">3</div>
+                <p>Approval</p>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="step">
+                <div class="circle">4</div>
+                <p>Complete</p>
+            </div>
+        </div>
+    </div>
+    <!-- the end -->
+    <!-- Start of main project -->
+    <div class="boxes">
+        <!-- Box Start -->
+        <div class="box">
+
+            <h1>Additional Details</h1>
+            <span>Address Details</span>
+            <br><br>
+          <form id="addressForm">
+                Home/Building.No
+                <br><br> <input type="text" id="name" placeholder="Enter your home/building.no" name="fullname"
+                    required><br><br>
+                Street/Locality
+                <br><br> <input type="text" id="name" placeholder="Enter your Street/Locality " name="fullname"
+                    required><br><br>
+                Village/Area
+
+                <br><br> <input type="text" id="name" placeholder="Enter your Village/Area name" name="fullname"
+                    required><br><br>
+                <div class="address-row">
+
+                    <div class="address-field">
+                        City/Town
+                        <br><br>
+
+                        <select id="city" name="city" required>
+                            <option value="">Select your city/town</option>
+
+                            <optgroup label="Maharashtra">
+                                <option value="mumbai">Mumbai</option>
+                                <option value="thane">Thane</option>
+                                <option value="navi-mumbai">Navi Mumbai</option>
+                                <option value="mira-bhayandar">Mira-Bhayandar</option>
+                                <option value="vasai-virar">Vasai-Virar</option>
+                                <option value="kalyan-dombivli">Kalyan-Dombivli</option>
+                                <option value="ulhasnagar">Ulhasnagar</option>
+                                <option value="bhiwandi">Bhiwandi</option>
+                                <option value="panvel">Panvel</option>
+                                <option value="pune">Pune</option>
+                                <option value="nagpur">Nagpur</option>
+                                <option value="nashik">Nashik</option>
+                                <option value="chhatrapati-sambhajinagar">Chhatrapati Sambhajinagar</option>
+                                <option value="solapur">Solapur</option>
+                                <option value="kolhapur">Kolhapur</option>
+                                <option value="amravati">Amravati</option>
+                                <option value="jalgaon">Jalgaon</option>
+                                <option value="akola">Akola</option>
+                                <option value="latur">Latur</option>
+                                <option value="ahmednagar">Ahilyanagar</option>
+                            </optgroup>
+                            <optgroup label="Delhi">
+                                <option value="new-delhi">New Delhi</option>
+                                <option value="delhi">Delhi</option>
+                            </optgroup>
+
+                            <optgroup label="Karnataka">
+                                <option value="bengaluru">Bengaluru</option>
+                                <option value="mysuru">Mysuru</option>
+                                <option value="mangaluru">Mangaluru</option>
+                                <option value="hubballi">Hubballi</option>
+                                <option value="belagavi">Belagavi</option>
+                            </optgroup>
+
+                            <optgroup label="Gujarat">
+                                <option value="ahmedabad">Ahmedabad</option>
+                                <option value="surat">Surat</option>
+                                <option value="vadodara">Vadodara</option>
+                                <option value="rajkot">Rajkot</option>
+                                <option value="gandhinagar">Gandhinagar</option>
+                                <option value="bhavnagar">Bhavnagar</option>
+                            </optgroup>
+
+                            <optgroup label="Tamil Nadu">
+                                <option value="chennai">Chennai</option>
+                                <option value="coimbatore">Coimbatore</option>
+                                <option value="madurai">Madurai</option>
+                                <option value="tiruchirappalli">Tiruchirappalli</option>
+                                <option value="salem">Salem</option>
+                            </optgroup>
+
+                            <optgroup label="Telangana">
+                                <option value="hyderabad">Hyderabad</option>
+                                <option value="warangal">Warangal</option>
+                                <option value="nizamabad">Nizamabad</option>
+                            </optgroup>
+
+                            <optgroup label="Uttar Pradesh">
+                                <option value="lucknow">Lucknow</option>
+                                <option value="kanpur">Kanpur</option>
+                                <option value="agra">Agra</option>
+                                <option value="varanasi">Varanasi</option>
+                                <option value="prayagraj">Prayagraj</option>
+                                <option value="noida">Noida</option>
+                                <option value="ghaziabad">Ghaziabad</option>
+                                <option value="meerut">Meerut</option>
+                            </optgroup>
+
+                            <optgroup label="Rajasthan">
+                                <option value="jaipur">Jaipur</option>
+                                <option value="jodhpur">Jodhpur</option>
+                                <option value="udaipur">Udaipur</option>
+                                <option value="kota">Kota</option>
+                                <option value="ajmer">Ajmer</option>
+                            </optgroup>
+
+                            <optgroup label="West Bengal">
+                                <option value="kolkata">Kolkata</option>
+                                <option value="howrah">Howrah</option>
+                                <option value="durgapur">Durgapur</option>
+                                <option value="siliguri">Siliguri</option>
+                            </optgroup>
+
+                            <optgroup label="Other Major Cities">
+                                <option value="patna">Patna</option>
+                                <option value="bhopal">Bhopal</option>
+                                <option value="indore">Indore</option>
+                                <option value="chandigarh">Chandigarh</option>
+                                <option value="amritsar">Amritsar</option>
+                                <option value="ludhiana">Ludhiana</option>
+                                <option value="dehradun">Dehradun</option>
+                                <option value="ranchi">Ranchi</option>
+                                <option value="guwahati">Guwahati</option>
+                                <option value="bhubaneswar">Bhubaneswar</option>
+                                <option value="raipur">Raipur</option>
+                                <option value="kochi">Kochi</option>
+                                <option value="thiruvananthapuram">Thiruvananthapuram</option>
+                                <option value="visakhapatnam">Visakhapatnam</option>
+                                <option value="vijayawada">Vijayawada</option>
+                            </optgroup>
+                        </select>
+                    </div>
+                    <!-- close dropdown list for city/town -->
+
+                    <div class="address-field">
+                        District
+                        <br><br>
+
+                        <select id="district" name="district" required>
+                            <option value="">Select your district</option>
+                            <option>Ahmednagar (Ahilyanagar)</option>
+                            <option>Akola</option>
+                            <option>Amravati</option>
+                            <option>Beed</option>
+                            <option>Bhandara</option>
+                            <option>Buldhana</option>
+                            <option>Chandrapur</option>
+                            <option>Chhatrapati Sambhajinagar</option>
+                            <option>Dhule</option>
+                            <option>Gadchiroli</option>
+                            <option>Gondia</option>
+                            <option>Hingoli</option>
+                            <option>Jalgaon</option>
+                            <option>Jalna</option>
+                            <option>Kolhapur</option>
+                            <option>Latur</option>
+                            <option>Mumbai City</option>
+                            <option>Mumbai Suburban</option>
+                            <option>Nagpur</option>
+                            <option>Nanded</option>
+                            <option>Nandurbar</option>
+                            <option>Nashik</option>
+                            <option>Palghar</option>
+                            <option>Parbhani</option>
+                            <option>Pune</option>
+                            <option>Raigad</option>
+                            <option>Ratnagiri</option>
+                            <option>Sangli</option>
+                            <option>Satara</option>
+                            <option>Sindhudurg</option>
+                            <option>Solapur</option>
+                            <option>Thane</option>
+                            <option>Wardha</option>
+                            <option>Washim</option>
+                            <option>Yavatmal</option>
+                        </select>
+                    </div>
+                </div>
+            </form>
+            <br>
+
+            <!-- dropdownlist for state -->
+
+            <!-- code for pin code -->
+            <!-- State and Pin Code -->
+            <div class="address-row2">
+
+                <div class="address-field2">
+                    State
+                    <br><br>
+
+                    <select id="State" name="State" required>
+                        <option value="">Select your state</option>
+                        <option>Andhra Pradesh</option>
+                        <option>Arunachal Pradesh</option>
+                        <option>Assam</option>
+                        <option>Bihar</option>
+                        <option>Chhattisgarh</option>
+                        <option>Goa</option>
+                        <option>Gujarat</option>
+                        <option>Haryana</option>
+                        <option>Himachal Pradesh</option>
+                        <option>Jharkhand</option>
+                        <option>Karnataka</option>
+                        <option>Kerala</option>
+                        <option>Madhya Pradesh</option>
+                        <option>Maharashtra</option>
+                        <option>Manipur</option>
+                        <option>Meghalaya</option>
+                        <option>Mizoram</option>
+                        <option>Nagaland</option>
+                        <option>Odisha</option>
+                        <option>Punjab</option>
+                        <option>Rajasthan</option>
+                        <option>Sikkim</option>
+                        <option>Tamil Nadu</option>
+                        <option>Telangana</option>
+                        <option>Tripura</option>
+                        <option>Uttar Pradesh</option>
+                        <option>Uttarakhand</option>
+                        <option>West Bengal</option>
+                        <option>Andaman and Nicobar Islands</option>
+                        <option>Chandigarh</option>
+                        <option>Dadra and Nagar Haveli and Daman and Diu</option>
+                        <option>Delhi</option>
+                        <option>Jammu and Kashmir</option>
+                        <option>Ladakh</option>
+                        <option>Lakshadweep</option>
+                        <option>Puducherry</option>
+
+                    </select>
+                </div>
+
+
+                <div class="address-field2">
+                    Enter Pin Code:
+                    <br><br>
+
+                    <input type="text" id="pin" placeholder="Pin Code" name="pincode" maxlength="6" inputmode="numeric"
+                        pattern="[0-9]{6}" required>
+                </div>
+
+            </div>
+            <!-- address row close -->
+
+            </form>
+
+
+        </div>
+        <!-- End Of Box -->
+        <br><br>
+        <!-- Start Of Box1 -->
+        <div class="box1">
+          <form id="detailsForm">
+                <div class="address-row3">
+
+                    <div class="address-field3">
+                        Religion
+                        <br><br>
+
+                        <select id="religion" name="religion" required>
+                            <option value="">Select your religion</option>
+                            <option value="hinduism">Hinduism</option>
+                            <option value="islam">Islam</option>
+                            <option value="christianity">Christianity</option>
+                            <option value="sikhism">Sikhism</option>
+                            <option value="buddhism">Buddhism</option>
+                            <option value="jainism">Jainism</option>
+                            <option value="zoroastrianism">Zoroastrianism (Parsi)</option>
+                            <option value="judaism">Judaism</option>
+                            <option value="tribal-indigenous">Tribal / Indigenous religions</option>
+                            <option value="other">Other</option>
+
+
+
+                        </select>
+                    </div>
+
+                </div>
+                <!-- address row close -->
+                <br>
+                <br>
+
+                <div class="document">
+
+                    <div class="document-radio">
+
+
+                        <div class="document-heading">
+                            Select document you are uploading
+                        </div>
+
+                        <label>
+                            <input type="radio" name="document" value="aadhaar" required>
+                            Aadhar card
+                        </label>
+
+                        <label>
+                            <input type="radio" name="document" value="voter-id">
+                            Voter ID
+                        </label>
+
+                        <label>
+                            <input type="radio" name="document" value="driving-licence">
+                            Driving Licence
+                        </label>
+
+                        <label>
+                            <input type="radio" name="document" value="passport">
+                            Passport
+                        </label>
+
+                        <label>
+                            <input type="radio" name="document" value="ration-card">
+                            Ration Card
+                        </label>
+
+                        <label>
+                            <input type="radio" name="document" value="other">
+                            Other
+                        </label>
+
+
+
+
+                    </div>
+                    <br><br>
+                      
+                    <!-- end of document radio -->
+                </div>
+               
+                <div class="documentnumber">
+                    Document number
+                     <br>
+                    <label>
+                           
+                          
+                        <input type="number" name="numberdoc" id="voter" value="document" required>
+                     
+                    </label>
+                </div>
+                <br><br>
+              
+                <!-- Start of upload photo -->
+                <!-- Upload Photo / Documents -->
+                <label for="photo">Upload Your Photo / Documents<br><br>(make a pdf , jpg file for all the document you
+                    want to upload):</label>
+                <br><br>
+
+                <input type="file" id="photo" name="photo" accept="image/*,.pdf" multiple required>
+
+                <p id="file-list">No files selected</p>
+
+                <br>
+                <!-- End of upload photot -->
+                <button type="button" class="previous-button1"
+                    onclick="window.location.href='voter1.html'">previous</button>
+                <br><br>
+                <button type="button" class="next-button1" onclick="checkForms()">
+    Next
+</button>
+            </form>
+
+        </div>
+        <!-- End Of Box1 -->
+    </div>
+    </div>
+    </div>
+    <script>
+    function checkForms() {
+        const addressForm = document.getElementById("addressForm");
+        const detailsForm = document.getElementById("detailsForm");
+
+        if (!addressForm.checkValidity()) {
+            addressForm.reportValidity();
+            return;
+        }
+
+        if (!detailsForm.checkValidity()) {
+            detailsForm.reportValidity();
+            return;
+        }
+
+        window.location.href = "voter3.html";
+    }
+</script>
+    <!-- javascript for upload photo -->
+    <script>
+        const photoInput = document.getElementById("photo");
+        const fileList = document.getElementById("file-list");
+
+        photoInput.addEventListener("change", function () {
+            const files = photoInput.files;
+
+            if (files.length > 5) {
+                alert("You can select a maximum of 5 files.");
+                photoInput.value = "";
+                fileList.textContent = "No files selected";
+                return;
+            }
+
+            if (files.length === 0) {
+                fileList.textContent = "No files selected";
+                return;
+            }
+
+            fileList.innerHTML = "";
+
+            for (let i = 0; i < files.length; i++) {
+                const item = document.createElement("p");
+                item.textContent = (i + 1) + ". " + files[i].name;
+                fileList.appendChild(item);
+            }
+        });
+    </script>
+</body>
+
+</html>

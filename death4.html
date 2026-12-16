@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Death Certificate Confirmation</title>
+
+    <link rel="stylesheet" href="death4.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- Header -->
+
+    <header class="header-container">
+
+        <img src="logo.png"
+             class="logo"
+             alt="Government Logo">
+
+        <div class="site-title">
+
+            <h1>Government Service Portal</h1>
+
+            <p>A Simple and Secure Digital Service Platform</p>
+
+            <span>सत्यमेव जयते</span>
+
+        </div>
+
+    </header>
+
+
+    <!-- Navigation -->
+
+    <nav class="navigation">
+
+        <div class="text1">
+
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+                Home
+            </a>
+
+            <a href="about.html">
+                <i class="fa-solid fa-circle-info"></i>
+                About
+            </a>
+
+            <a href="service.html">
+                <i class="fa-solid fa-landmark"></i>
+                Services
+            </a>
+
+            <a href="complaint-category.html">
+                <i class="fa-solid fa-file-circle-exclamation"></i>
+                Complaints
+            </a>
+
+            <a href="guideline.html">
+                <i class="fa-solid fa-book-open"></i>
+                Guidelines
+            </a>
+
+            <a href="contact.html">
+                <i class="fa-solid fa-envelope"></i>
+                Contact
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Process Bar -->
+
+    <div class="process">
+
+        <div class="step active">
+
+            <div class="circle">1</div>
+
+            <span>Selection</span>
+
+        </div>
+
+
+        <div class="line active-line"></div>
+
+
+        <div class="step active">
+
+            <div class="circle">2</div>
+
+            <span>Death Details</span>
+
+        </div>
+
+
+        <div class="line active-line"></div>
+
+
+        <div class="step active">
+
+            <div class="circle">3</div>
+
+            <span>Documents</span>
+
+        </div>
+
+
+        <div class="line active-line"></div>
+
+
+        <div class="step active">
+
+            <div class="circle">4</div>
+
+            <span>Confirmation</span>
+
+        </div>
+
+
+        <div class="line"></div>
+
+
+        <div class="step">
+
+            <div class="circle">5</div>
+
+            <span>Complete</span>
+
+        </div>
+
+    </div>
+
+
+    <!-- Heading -->
+
+    <section class="box">
+
+        <h1>Declaration & Final Confirmation</h1>
+
+        <span>
+            Check the information provided and accept the declaration before submitting your application.
+        </span>
+
+    </section>
+
+
+    <!-- Form -->
+
+    <form id="deathForm4">
+
+
+        <div class="boxes">
+
+
+            <!-- Application Checklist -->
+
+            <div class="container">
+
+                <h2>Application Checklist</h2>
+
+
+                <div class="check-item">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    <p>
+                        Death details have been entered correctly.
+                    </p>
+
+                </div>
+
+
+                <div class="check-item">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    <p>
+                        Applicant and contact details have been provided.
+                    </p>
+
+                </div>
+
+
+                <div class="check-item">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    <p>
+                        Required documents have been selected.
+                    </p>
+
+                </div>
+
+
+                <div class="check-item">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    <p>
+                        Required documents have been uploaded.
+                    </p>
+
+                </div>
+
+
+                <div class="notice">
+
+                    <h3>
+                        <i class="fa-solid fa-circle-info"></i>
+                        Important Notice
+                    </h3>
+
+                    <p>
+                        Please carefully check all the information and
+                        documents before submitting the application.
+                        Incorrect or incomplete information may affect
+                        the processing of the application.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Declaration -->
+
+            <div class="container">
+
+                <h2>Declaration</h2>
+
+
+                <div class="declaration">
+
+                    <input
+                        type="checkbox"
+                        id="declaration1"
+                    >
+
+                    <label for="declaration1">
+
+                        I confirm that the information provided in this
+                        application is true, complete and correct to
+                        the best of my knowledge.
+
+                    </label>
+
+                </div>
+
+
+                <div class="declaration">
+
+                    <input
+                        type="checkbox"
+                        id="declaration2"
+                    >
+
+                    <label for="declaration2">
+
+                        I confirm that the documents uploaded with this
+                        application are valid and belong to the
+                        applicant/deceased person's records as applicable.
+
+                    </label>
+
+                </div>
+
+
+                <label for="place">
+                    Place
+                </label>
+
+                <input
+                    type="text"
+                    id="place"
+                    placeholder="Enter place"
+                    required
+                >
+
+
+                <label for="date">
+                    Date
+                </label>
+
+                <input
+                    type="date"
+                    id="date"
+                    required
+                >
+
+            </div>
+
+        </div>
+
+
+        <!-- Buttons -->
+
+        <div class="button-container">
+
+            <button
+                type="button"
+                class="my-button previous"
+                onclick="window.location.href='death3.html'">
+
+                Previous
+
+            </button>
+
+
+            <button
+                type="submit"
+                class="my-button">
+
+                Submit Application
+
+            </button>
+
+        </div>
+
+    </form>
+
+
+    <script src="death4.js"></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,344 @@
+
+/* Apply to all elements */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-image: url("bhavan.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+}
+
+
+/* Website Header */
+
+.container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    width: 100%;
+    min-height: 128px;
+    height: auto;
+
+    padding: 10px 30px;
+}
+
+.logo {
+    width: 100%;
+    max-width: 100px;
+    height: auto;
+    object-fit: contain;
+}
+
+.site-title h1 {
+    font-size: 28px;
+    color: #2F4F46;
+    margin: 0;
+}
+
+.site-title p {
+    font-size: 16px;
+    color: #2F4F46;
+    margin: 8px 0;
+}
+
+.site-title span {
+    font-size: 14px;
+    color: #2F4F46;
+}
+
+
+/* Navigation */
+
+.navigation {
+    width: 100%;
+    min-height: 65px;
+    height: auto;
+
+    border: 2px solid black;
+    border-radius: 20px;
+    background-color: #2F4F46;
+
+    display: flex;
+    align-items: center;
+}
+
+.moving-text {
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.moving-text p {
+    display: inline-block;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+
+    animation: moveText 40s linear infinite;
+}
+
+@keyframes moveText {
+    from {
+        transform: translateX(100%);
+    }
+
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+
+/* Sign Up Section */
+
+.signup-section {
+    width: 100%;
+    min-height: calc(100vh - 193px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px 15px;
+}
+
+
+/* Sign Up Container */
+
+.signup-container {
+    width: 100%;
+    max-width: 640px;
+
+    padding: 35px;
+
+    background-color: #F8FAF8;
+    border: 2px solid #2F4F46;
+    border-radius: 20px;
+
+    box-sizing: border-box;
+}
+
+
+/* Heading */
+
+.signup-container h1 {
+    text-align: center;
+    font-size: 32px;
+    color: #2F4F46;
+
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+
+/* Subtitle */
+
+.signuptext {
+    text-align: center;
+    font-size: 16px;
+    color: #2F4F46;
+
+    margin-bottom: 30px;
+}
+
+
+/* Input Groups */
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+
+/* Labels */
+
+.input-group label {
+    font-size: 16px;
+    font-weight: bold;
+    color: #2F4F46;
+
+    margin-bottom: 8px;
+}
+
+
+/* Input Boxes */
+
+.input-group input {
+    width: 100%;
+    max-width: 100%;
+    min-height: 48px;
+
+    padding: 12px 15px;
+
+    border: 1px solid #2F4F46;
+    border-radius: 10px;
+
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+
+/* Input Focus */
+
+.input-group input:focus {
+    outline: 2px solid #2F4F46;
+    outline-offset: 2px;
+}
+
+
+/* Sign Up Button */
+
+.signupbutton {
+    width: 100%;
+    min-height: 55px;
+
+    margin-top: 10px;
+
+    background-color: #2F4F46;
+    color: white;
+
+    border: none;
+    border-radius: 12px;
+
+    font-size: 20px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.signupbutton:hover {
+    background-color: #416B5E;
+}
+
+
+/* Login Link */
+
+.login-link {
+    text-align: center;
+    font-size: 16px;
+    color: #2F4F46;
+
+    margin-top: 25px;
+    margin-bottom: 0;
+}
+
+.login-link a {
+    color: #2F4F46;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+
+/* Responsive Design for Mobile */
+
+@media (max-width: 600px) {
+
+    .container {
+        gap: 12px;
+        padding: 10px 15px;
+    }
+
+    .logo {
+        max-width: 65px;
+    }
+
+    .site-title h1 {
+        font-size: 19px;
+    }
+
+    .site-title p {
+        font-size: 12px;
+    }
+
+    .site-title span {
+        font-size: 11px;
+    }
+
+    .navigation {
+        border-radius: 12px;
+    }
+
+    .moving-text p {
+        font-size: 15px;
+    }
+
+    .signup-section {
+        min-height: auto;
+        padding: 30px 15px;
+    }
+
+    .signup-container {
+        padding: 25px 20px;
+    }
+
+    .signup-container h1 {
+        font-size: 25px;
+    }
+
+    .signuptext {
+        font-size: 14px;
+    }
+
+    .input-group label {
+        font-size: 15px;
+    }
+
+    .input-group input {
+        font-size: 16px;
+        min-height: 45px;
+    }
+
+    .signupbutton {
+        font-size: 18px;
+    }
+
+    .login-link {
+        font-size: 14px;
+    }
+}
+
+
+/* Extra Small Screens */
+
+@media (max-width: 350px) {
+
+    .container {
+        gap: 8px;
+        padding: 10px;
+    }
+
+    .logo {
+        max-width: 50px;
+    }
+
+    .site-title h1 {
+        font-size: 16px;
+    }
+
+    .site-title p {
+        font-size: 10px;
+    }
+
+    .site-title span {
+        font-size: 10px;
+    }
+
+    .signup-container {
+        padding: 20px 15px;
+    }
+
+    .signup-container h1 {
+        font-size: 22px;
+    }
+
+}

@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ration Card - Declaration</title>
+
+    <link rel="stylesheet" href="ra4.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header-container">
+
+        <img src="logo.png" alt="Government Logo" class="logo">
+
+        <div class="site-title">
+
+            <h1>Government Service Portal</h1>
+
+            <p>A Simple and Secure Digital Service Platform</p>
+
+            <span>सत्यमेव जयते</span>
+
+        </div>
+
+    </header>
+
+
+    <!-- NAVIGATION -->
+
+    <nav class="navigation">
+
+        <div class="text1">
+
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+                Home
+            </a>
+
+            <a href="about.html">
+                <i class="fa-solid fa-circle-info"></i>
+                About
+            </a>
+
+            <a href="service.html">
+                <i class="fa-solid fa-landmark"></i>
+                Services
+            </a>
+
+            <a href="complaint-category.html">
+                <i class="fa-solid fa-file-circle-exclamation"></i>
+                Complaints
+            </a>
+
+            <a href="guideline.html">
+                <i class="fa-solid fa-book-open"></i>
+                Guidelines
+            </a>
+
+            <a href="contact.html">
+                <i class="fa-solid fa-envelope"></i>
+                Contact
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- PROCESS BAR -->
+
+    <div class="container1">
+
+        <div class="process">
+
+            <div class="step active">
+                <div class="circle">1</div>
+                <span>Application</span>
+            </div>
+
+            <div class="line active-line"></div>
+
+            <div class="step active">
+                <div class="circle">2</div>
+                <span>Family Details</span>
+            </div>
+
+            <div class="line active-line"></div>
+
+            <div class="step active">
+                <div class="circle">3</div>
+                <span>Documents</span>
+            </div>
+
+            <div class="line active-line"></div>
+
+            <div class="step active">
+                <div class="circle">4</div>
+                <span>Confirmation</span>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="step">
+                <div class="circle">5</div>
+                <span>Complete</span>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- PAGE HEADING -->
+
+    <div class="box">
+
+        <h1>Declaration & Final Confirmation</h1>
+
+        <span>
+            Please check the application requirements and confirm your declaration before submitting.
+        </span>
+
+    </div>
+
+
+    <!-- MAIN CONTENT -->
+
+    <form id="raForm4">
+
+        <div class="boxes">
+
+
+            <!-- LEFT BOX -->
+
+            <div class="container">
+
+                <h2>Application Checklist</h2>
+
+                <p>
+                    <i class="fa-solid fa-circle-check"></i>
+                    Personal details have been provided.
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-circle-check"></i>
+                    Address details have been provided.
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-circle-check"></i>
+                    Family details have been provided.
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-circle-check"></i>
+                    Required documents have been selected.
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-circle-check"></i>
+                    Required documents have been uploaded.
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-circle-check"></i>
+                    Application details have been checked.
+                </p>
+
+                <div class="notice">
+
+                    <h3>Important</h3>
+
+                    <p>
+                        Please make sure that the information and documents
+                        submitted in the previous steps are correct and valid.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT BOX -->
+
+            <div class="container">
+
+                <h2>Declaration</h2>
+
+                <p class="declaration-text">
+                    I hereby declare that the information provided by me
+                    in this application is true and correct to the best of
+                    my knowledge and belief.
+                </p>
+
+                <p class="declaration-text">
+                    I understand that the information and documents submitted
+                    may be verified by the concerned authority.
+                </p>
+
+
+                <label class="checkbox">
+
+                    <input type="checkbox" id="declaration1">
+
+                    I confirm that the information provided is correct.
+
+                </label>
+
+
+                <label class="checkbox">
+
+                    <input type="checkbox" id="declaration2">
+
+                    I agree to the declaration and wish to submit my application.
+
+                </label>
+
+
+                <div class="details">
+
+                    <label for="place">
+                        Place
+                    </label>
+
+                    <input type="text" id="place"
+                        placeholder="Enter place">
+
+
+                    <label for="date">
+                        Date
+                    </label>
+
+                    <input type="date" id="date">
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- BUTTONS -->
+
+        <div class="button-container">
+
+            <button type="button"
+                class="my-button previous-button"
+                onclick="window.location.href='ra3.html'">
+
+                Previous
+
+            </button>
+
+
+            <button type="submit"
+                class="my-button">
+
+                Submit Application
+
+            </button>
+
+        </div>
+
+    </form>
+
+
+    <script src="ra4.js"></script>
+
+</body>
+
+</html>

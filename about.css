@@ -1,0 +1,366 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+   background-image: url("parliament.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    /* background-color: #E8EFE8; */
+}
+
+/* Header */
+
+.header-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    min-height: 128px;
+    height: auto;
+    padding: 10px 30px;
+}
+
+.logo {
+    width: 100%;
+    max-width: 100px;
+    height: auto;
+    object-fit: contain;
+}
+
+.site-title h1 {
+    font-size: 28px;
+    color: #2F4F46;
+    margin: 0;
+}
+
+.site-title p {
+    font-size: 16px;
+    color: #2F4F46;
+    margin: 8px 0;
+}
+
+.site-title span {
+    font-size: 14px;
+    color: #2F4F46;
+}
+
+/* Navigation */
+
+.navigation {
+    width: 100%;
+    min-height: 110px;
+    height: auto;
+    border: 2px solid black;
+    border-radius: 20px;
+    background-color: #2F4F46;
+    margin-top: 14px;
+}
+
+.text1 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 100%;
+    padding: 36px 20px;
+}
+
+.text1 a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #EFEDED;
+    color: rgb(239, 237, 237);
+    font-size: 20px;
+}
+
+.text1 a i {
+    font-size: 20px;
+}
+
+.text1 a:hover,
+.text1 a.active {
+    color: #D5E1D8;
+}
+
+/* Page Title */
+
+.page-title {
+    text-align: center;
+    margin: 50px 20px 30px;
+}
+
+.page-title h1 {
+    color: #2F4F46;
+    font-size: 42px;
+    margin: 0 0 10px;
+}
+
+.page-title p {
+    font-size: 20px;
+    margin: 0;
+}
+
+/* About Us Main Card */
+
+.about-card {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    width: 92%;
+    max-width: 1200px;
+    min-height: 250px;
+    height: auto;
+    margin: 30px auto;
+    padding: 30px;
+    border: 2px solid #2F4F46;
+    border-radius: 20px;
+    background-color: white;
+}
+
+.about-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex: 1;
+    color: #2F4F46;
+    font-size: 65px;
+}
+
+.about-text {
+    flex: 2;
+}
+
+.about-text h2 {
+    color: #2F4F46;
+    font-size: 28px;
+    margin-top: 0;
+}
+
+.about-text p {
+    font-size: 20px;
+    line-height: 1.5;
+    margin-bottom: 0;
+}
+
+/* Information Cards */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    width: 92%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+.card {
+    min-width: 0;
+    min-height: 250px;
+    height: auto;
+    padding: 25px;
+    border: 2px solid #2F4F46;
+    border-radius: 20px;
+    background-color: white;
+}
+
+.card-heading {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.card-heading i {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+    border: 2px solid #D5E1D8;
+    border-radius: 50%;
+    background-color: #E8EFE8;
+    color: #2F4F46;
+    font-size: 28px;
+}
+
+.card h2 {
+    color: #2F4F46;
+    font-size: 25px;
+}
+
+.card p,
+.card li {
+    font-size: 19px;
+    line-height: 1.5;
+}
+
+.card ul {
+    padding-left: 25px;
+}
+
+/* Back to Home Button */
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    margin: 40px 0;
+}
+
+.my-button {
+    width: 90%;
+    max-width: 240px;
+    min-height: 60px;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background-color: #2F4F46;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.my-button i {
+    margin-right: 8px;
+}
+
+.my-button:hover {
+    background-color: #203B33;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+
+    .text1 {
+        gap: 25px;
+        padding: 25px 15px;
+    }
+
+    .cards {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .about-card {
+        gap: 20px;
+    }
+
+    .about-image {
+        font-size: 45px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .header-container {
+        gap: 12px;
+        padding: 10px 15px;
+    }
+
+    .logo {
+        max-width: 65px;
+    }
+
+    .site-title h1 {
+        font-size: 19px;
+    }
+
+    .site-title p {
+        font-size: 12px;
+    }
+
+    .site-title span {
+        font-size: 11px;
+    }
+
+    .navigation {
+        min-height: auto;
+    }
+
+    .text1 {
+        gap: 18px;
+        padding: 20px 10px;
+    }
+
+    .text1 a {
+        font-size: 15px;
+        gap: 6px;
+    }
+
+    .text1 a i {
+        font-size: 16px;
+    }
+
+    .page-title {
+        margin: 35px 15px 25px;
+    }
+
+    .page-title h1 {
+        font-size: 30px;
+    }
+
+    .page-title p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .about-card {
+        flex-direction: column;
+        width: 92%;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .about-image {
+        font-size: 45px;
+    }
+
+    .about-text h2 {
+        font-size: 22px;
+    }
+
+    .about-text p {
+        font-size: 17px;
+    }
+
+    .cards {
+        width: 92%;
+        gap: 20px;
+    }
+
+    .card {
+        padding: 20px;
+        min-height: auto;
+    }
+
+    .card-heading {
+        gap: 12px;
+    }
+
+    .card-heading i {
+        width: 45px;
+        height: 45px;
+        font-size: 20px;
+    }
+
+    .card h2 {
+        font-size: 20px;
+    }
+
+    .card p,
+    .card li {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .my-button {
+        font-size: 17px;
+    }
+}

@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Death Certificate Documents</title>
+
+    <link rel="stylesheet" href="death3.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- Header -->
+
+    <header class="header-container">
+
+        <img src="logo.png"
+             class="logo"
+             alt="Government Logo">
+
+        <div class="site-title">
+
+            <h1>Government Service Portal</h1>
+
+            <p>A Simple and Secure Digital Service Platform</p>
+
+            <span>सत्यमेव जयते</span>
+
+        </div>
+
+    </header>
+
+
+    <!-- Navigation -->
+
+    <nav class="navigation">
+
+        <div class="text1">
+
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+                Home
+            </a>
+
+            <a href="about.html">
+                <i class="fa-solid fa-circle-info"></i>
+                About
+            </a>
+
+            <a href="service.html">
+                <i class="fa-solid fa-landmark"></i>
+                Services
+            </a>
+
+            <a href="complaint-category.html">
+                <i class="fa-solid fa-file-circle-exclamation"></i>
+                Complaints
+            </a>
+
+            <a href="guideline.html">
+                <i class="fa-solid fa-book-open"></i>
+                Guidelines
+            </a>
+
+            <a href="contact.html">
+                <i class="fa-solid fa-envelope"></i>
+                Contact
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Process Bar -->
+
+    <div class="process">
+
+        <div class="step active">
+
+            <div class="circle">1</div>
+
+            <span>Selection</span>
+
+        </div>
+
+
+        <div class="line active-line"></div>
+
+
+        <div class="step active">
+
+            <div class="circle">2</div>
+
+            <span>Death Details</span>
+
+        </div>
+
+
+        <div class="line active-line"></div>
+
+
+        <div class="step active">
+
+            <div class="circle">3</div>
+
+            <span>Documents</span>
+
+        </div>
+
+
+        <div class="line"></div>
+
+
+        <div class="step">
+
+            <div class="circle">4</div>
+
+            <span>Confirmation</span>
+
+        </div>
+
+
+        <div class="line"></div>
+
+
+        <div class="step">
+
+            <div class="circle">5</div>
+
+            <span>Complete</span>
+
+        </div>
+
+    </div>
+
+
+    <!-- Heading -->
+
+    <section class="box">
+
+        <h1>Death Certificate Documents</h1>
+
+        <span>
+            Select the required documents and upload clear copies for verification.
+        </span>
+
+    </section>
+
+
+    <!-- Form -->
+
+    <form id="deathForm3">
+
+
+        <div class="boxes">
+
+
+            <!-- Required Documents -->
+
+            <div class="container">
+
+                <h2>Required Documents</h2>
+
+
+                <label for="identityProof">
+                    Applicant Identity Proof
+                </label>
+
+                <select id="identityProof" required>
+
+                    <option value="">
+                        Select Identity Proof
+                    </option>
+
+                    <option value="Aadhaar Card">
+                        Aadhaar Card
+                    </option>
+
+                    <option value="Passport">
+                        Passport
+                    </option>
+
+                    <option value="Voter ID">
+                        Voter ID
+                    </option>
+
+                    <option value="Driving Licence">
+                        Driving Licence
+                    </option>
+
+                </select>
+
+
+                <label for="addressProof">
+                    Applicant Address Proof
+                </label>
+
+                <select id="addressProof" required>
+
+                    <option value="">
+                        Select Address Proof
+                    </option>
+
+                    <option value="Aadhaar Card">
+                        Aadhaar Card
+                    </option>
+
+                    <option value="Passport">
+                        Passport
+                    </option>
+
+                    <option value="Voter ID">
+                        Voter ID
+                    </option>
+
+                    <option value="Electricity Bill">
+                        Electricity Bill
+                    </option>
+
+                    <option value="Bank Statement">
+                        Bank Statement
+                    </option>
+
+                </select>
+
+
+                <label for="deathProof">
+                    Proof of Death
+                </label>
+
+                <select id="deathProof" required>
+
+                    <option value="">
+                        Select Proof of Death
+                    </option>
+
+                    <option value="Hospital Death Record">
+                        Hospital Death Record
+                    </option>
+
+                    <option value="Medical Certificate">
+                        Medical Certificate
+                    </option>
+
+                    <option value="Doctor's Certificate">
+                        Doctor's Certificate
+                    </option>
+
+                    <option value="Other">
+                        Other
+                    </option>
+
+                </select>
+
+
+                <label for="relationshipProof">
+                    Relationship Proof
+                </label>
+
+                <select id="relationshipProof" required>
+
+                    <option value="">
+                        Select Relationship Proof
+                    </option>
+
+                    <option value="Birth Certificate">
+                        Birth Certificate
+                    </option>
+
+                    <option value="Marriage Certificate">
+                        Marriage Certificate
+                    </option>
+
+                    <option value="Family Document">
+                        Family Document
+                    </option>
+
+                    <option value="Other">
+                        Other
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Document Upload -->
+
+            <div class="container">
+
+                <h2>Document Upload & Declaration</h2>
+
+
+                <label for="identityFile">
+                    Upload Identity Proof
+                </label>
+
+                <input
+                    type="file"
+                    id="identityFile"
+                    accept=".pdf,.jpg,.jpeg,.png"
+                    required
+                >
+
+
+                <label for="addressFile">
+                    Upload Address Proof
+                </label>
+
+                <input
+                    type="file"
+                    id="addressFile"
+                    accept=".pdf,.jpg,.jpeg,.png"
+                    required
+                >
+
+
+                <label for="deathFile">
+                    Upload Proof of Death
+                </label>
+
+                <input
+                    type="file"
+                    id="deathFile"
+                    accept=".pdf,.jpg,.jpeg,.png"
+                    required
+                >
+
+
+                <label for="relationshipFile">
+                    Upload Relationship Proof
+                </label>
+
+                <input
+                    type="file"
+                    id="relationshipFile"
+                    accept=".pdf,.jpg,.jpeg,.png"
+                    required
+                >
+
+
+                <label for="photo">
+                    Upload Applicant Photograph
+                </label>
+
+                <input
+                    type="file"
+                    id="photo"
+                    accept=".jpg,.jpeg,.png"
+                    required
+                >
+
+
+                <div class="declaration">
+
+                    <input
+                        type="checkbox"
+                        id="declaration"
+                    >
+
+                    <label for="declaration">
+
+                        I declare that the information and documents
+                        provided by me are true and correct.
+
+                    </label>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Buttons -->
+
+        <div class="button-container">
+
+            <button
+                type="button"
+                class="my-button previous"
+                onclick="window.location.href='death2.html'">
+
+                Previous
+
+            </button>
+
+
+            <button
+                type="submit"
+                class="my-button">
+
+                Next
+
+            </button>
+
+        </div>
+
+    </form>
+
+
+    <script src="death3.js"></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,263 @@
+body {
+    margin: 0;
+    background-image: url("bhavan.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    /* background-color: #E8EFE8; */
+}
+body {
+    margin: 0;
+    background-image: url("bhavan.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    /* background-color: #E8EFE8; */
+}
+/* Logo container */
+
+.container {
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    gap: 20px;
+    width: 100%;
+    min-height: 128px;
+    height: auto;
+    padding: 10px 30px;
+    box-sizing: border-box;
+}
+
+/* Logo */
+.logo {
+    width: 100%;
+    max-width: 100px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Website title */
+.site-title h1 {
+    font-size: 28px;
+    color: #2F4F46;
+    margin: 0;
+}
+
+.site-title p {
+    font-size: 16px;
+    color: #2F4F46;
+    margin: 8px 0;
+}
+
+.site-title span {
+    font-size: 14px;
+    color: #2F4F46;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+    .container {
+        gap: 12px;
+        padding: 10px 15px;
+    }
+
+    .logo {
+        max-width: 65px;
+    }
+
+    .site-title h1 {
+        font-size: 19px;
+    }
+
+    .site-title p {
+        font-size: 12px;
+    }
+
+    .site-title span {
+        font-size: 11px;
+    }
+}
+
+.navigation {
+    border: 2px solid black;
+    width: 100%;
+    min-height: 110px;
+    height: auto;
+    border-radius: 20px;
+    background-color: #2F4F46;
+    margin-top: 14px;
+}
+
+.container1 {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+
+
+}
+.text1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 176px;
+    width: 100%;
+    padding: 36px;
+    box-sizing: border-box;
+}
+
+.text1 a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    text-decoration: none;
+    color: rgb(239, 237, 237);
+    font-size: 20px;
+}
+
+.text1 a i {
+    font-size: 20px;
+}
+
+.text1 a:hover {
+    color: #D5E1D8;
+}
+
+@media (max-width: 700px) {
+
+    .navigation {
+        min-height: auto;
+        height: auto;
+    }
+
+    .text1 {
+        gap: 20px;
+        padding: 20px 10px;
+    }
+
+    .text1 a {
+        font-size: 16px;
+        gap: 7px;
+    }
+
+    .text1 a i {
+        font-size: 17px;
+    }
+}
+/* Page heading */
+.services-heading {
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.services-heading h1 {
+    color: #2F4F46;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.services-heading p {
+    font-size: 18px;
+    color: #333;
+}
+
+/* Services cards layout */
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+/* Individual card */
+.service-card {
+    background-color: white;
+    border: 2px solid #2F4F46;
+    border-radius: 20px;
+    padding: 25px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.service-card i {
+    font-size: 40px;
+    color: #2F4F46;
+    margin-bottom: 15px;
+}
+
+.service-card h2 {
+    color: #2F4F46;
+    font-size: 23px;
+}
+
+.service-card p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+}
+
+.service-card a {
+    display: inline-block;
+    background-color: #2F4F46;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    margin-top: 10px;
+}
+
+.service-card a:hover {
+    background-color: #42685C;
+}
+
+/* Home button */
+.button-container {
+    display: flex;
+    justify-content: center;
+    margin: 40px 0;
+}
+
+.home-button {
+    width: 90%;
+    max-width: 240px;
+    min-height: 55px;
+    background-color: #2F4F46;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* Tablet screens */
+@media (max-width: 900px) {
+    .services-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Small screens */
+@media (max-width: 600px) {
+    .services-container {
+        grid-template-columns: minmax(0, 1fr);
+        width: 90%;
+        gap: 20px;
+    }
+
+    .services-heading h1 {
+        font-size: 28px;
+    }
+
+    .services-heading p {
+        font-size: 16px;
+    }
+
+    .service-card {
+        padding: 20px;
+    }
+}

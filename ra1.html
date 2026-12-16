@@ -1,0 +1,1333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ration Card Application</title>
+
+    <link rel="stylesheet" href="ra1.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header-container">
+
+        <img src="logo.png" alt="Government Logo" class="logo">
+
+        <div class="site-title">
+
+            <h1>Government Service Portal</h1>
+
+            <p>A Simple and Secure Digital Service Platform</p>
+
+            <span>सत्यमेव जयते</span>
+
+        </div>
+
+    </header>
+
+
+    <!-- Navigation -->
+    <nav class="navigation">
+
+        <div class="text1">
+
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+                Home
+            </a>
+
+            <a href="about.html">
+                <i class="fa-solid fa-circle-info"></i>
+                About
+            </a>
+
+            <a href="service.html">
+                <i class="fa-solid fa-landmark"></i>
+                Services
+            </a>
+
+            <a href="complaint-category.html">
+                <i class="fa-solid fa-file-circle-exclamation"></i>
+                Complaints
+            </a>
+
+            <a href="guideline.html">
+                <i class="fa-solid fa-book-open"></i>
+                Guidelines
+            </a>
+
+            <a href="contact.html">
+                <i class="fa-solid fa-envelope"></i>
+                Contact
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Process Bar -->
+
+    <div class="process">
+
+        <div class="step active">
+            <div class="circle">1</div>
+            <span>Application</span>
+        </div>
+
+        <div class="line"></div>
+
+        <div class="step">
+            <div class="circle">2</div>
+            <span>Family Details</span>
+        </div>
+
+        <div class="line"></div>
+
+        <div class="step">
+            <div class="circle">3</div>
+            <span>Documents</span>
+        </div>
+
+        <div class="line"></div>
+
+        <div class="step">
+            <div class="circle">4</div>
+            <span>Review</span>
+        </div>
+
+        <div class="line"></div>
+
+        <div class="step">
+            <div class="circle">5</div>
+            <span>Complete</span>
+        </div>
+
+    </div>
+
+
+    <!-- Heading -->
+
+    <div class="heading">
+
+        <h1>Ration Card Application</h1>
+
+        <p>
+            Enter the applicant's personal and contact details correctly.
+        </p>
+
+    </div>
+
+
+    <!-- Application Form -->
+
+    <form id="raForm1">
+
+        <div class="boxes">
+
+
+            <!-- Personal Details -->
+
+            <div class="box">
+
+                <h2>Personal Details</h2>
+
+
+                <label for="fullName">
+                    Full Name
+                </label>
+
+                <input type="text" id="fullName" placeholder="Enter full name" required>
+
+
+                <label for="dob">
+                    Date of Birth
+                </label>
+
+                <input type="date" id="dob" required>
+
+
+                <label>
+                    Gender
+                </label>
+
+                <div class="radio-group">
+
+                    <label>
+                        <input type="radio" name="gender" value="Male" required>
+                        Male
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gender" value="Female">
+                        Female
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gender" value="Other">
+                        Other
+                    </label>
+
+                </div>
+
+
+                <label for="fatherName">
+                    Father's / Husband's Name
+                </label>
+
+                <input type="text" id="fatherName" placeholder="Enter name" required>
+
+
+                <label for="mobile">
+                    Mobile Number
+                </label>
+
+                <input type="tel" id="mobile" placeholder="Enter 10-digit mobile number" maxlength="10" required>
+
+
+                <label for="aadhaar">
+                    Aadhaar Number
+                </label>
+
+                <input type="text" id="aadhaar" placeholder="Enter 12-digit Aadhaar number" maxlength="12" required>
+
+            </div>
+
+
+            <!-- Address Details -->
+
+            <div class="box">
+
+                <h2>Address Details</h2>
+
+
+                <label for="address">
+                    Residential Address
+                </label>
+
+                <textarea id="address" placeholder="Enter complete residential address" required></textarea>
+                <br><br>
+
+
+                <select id="state" required>
+
+                    <option value="">
+                        Select State / Union Territory
+                    </option>
+
+                    <option value="Andhra Pradesh">
+                        Andhra Pradesh
+                    </option>
+
+                    <option value="Arunachal Pradesh">
+                        Arunachal Pradesh
+                    </option>
+
+                    <option value="Assam">
+                        Assam
+                    </option>
+
+                    <option value="Bihar">
+                        Bihar
+                    </option>
+
+                    <option value="Chhattisgarh">
+                        Chhattisgarh
+                    </option>
+
+                    <option value="Goa">
+                        Goa
+                    </option>
+
+                    <option value="Gujarat">
+                        Gujarat
+                    </option>
+
+                    <option value="Haryana">
+                        Haryana
+                    </option>
+
+                    <option value="Himachal Pradesh">
+                        Himachal Pradesh
+                    </option>
+
+                    <option value="Jharkhand">
+                        Jharkhand
+                    </option>
+
+                    <option value="Karnataka">
+                        Karnataka
+                    </option>
+
+                    <option value="Kerala">
+                        Kerala
+                    </option>
+
+                    <option value="Madhya Pradesh">
+                        Madhya Pradesh
+                    </option>
+
+                    <option value="Maharashtra">
+                        Maharashtra
+                    </option>
+
+                    <option value="Manipur">
+                        Manipur
+                    </option>
+
+                    <option value="Meghalaya">
+                        Meghalaya
+                    </option>
+
+                    <option value="Mizoram">
+                        Mizoram
+                    </option>
+
+                    <option value="Nagaland">
+                        Nagaland
+                    </option>
+
+                    <option value="Odisha">
+                        Odisha
+                    </option>
+
+                    <option value="Punjab">
+                        Punjab
+                    </option>
+
+                    <option value="Rajasthan">
+                        Rajasthan
+                    </option>
+
+                    <option value="Sikkim">
+                        Sikkim
+                    </option>
+
+                    <option value="Tamil Nadu">
+                        Tamil Nadu
+                    </option>
+
+                    <option value="Telangana">
+                        Telangana
+                    </option>
+
+                    <option value="Tripura">
+                        Tripura
+                    </option>
+
+                    <option value="Uttar Pradesh">
+                        Uttar Pradesh
+                    </option>
+
+                    <option value="Uttarakhand">
+                        Uttarakhand
+                    </option>
+
+                    <option value="West Bengal">
+                        West Bengal
+                    </option>
+
+
+                    <!-- Union Territories -->
+
+                    <option value="Andaman and Nicobar Islands">
+                        Andaman and Nicobar Islands
+                    </option>
+
+                    <option value="Chandigarh">
+                        Chandigarh
+                    </option>
+
+                    <option value="Dadra and Nagar Haveli and Daman and Diu">
+                        Dadra and Nagar Haveli and Daman and Diu
+                    </option>
+
+                    <option value="Delhi">
+                        Delhi
+                    </option>
+
+                    <option value="Jammu and Kashmir">
+                        Jammu and Kashmir
+                    </option>
+
+                    <option value="Ladakh">
+                        Ladakh
+                    </option>
+
+                    <option value="Lakshadweep">
+                        Lakshadweep
+                    </option>
+
+                    <option value="Puducherry">
+                        Puducherry
+                    </option>
+
+                </select>
+
+
+              
+                <label for="district">District</label>
+
+                <select id="district" required>
+
+                    <option value="">Select District</option>
+
+                    <!-- Andhra Pradesh -->
+                    <optgroup label="Andhra Pradesh">
+                        <option>Alluri Sitharama Raju</option>
+                        <option>Anakapalli</option>
+                        <option>Anantapur</option>
+                        <option>Annamayya</option>
+                        <option>Bapatla</option>
+                        <option>Chittoor</option>
+                        <option>Dr. B. R. Ambedkar Konaseema</option>
+                        <option>East Godavari</option>
+                        <option>Eluru</option>
+                        <option>Guntur</option>
+                        <option>Kakinada</option>
+                        <option>Krishna</option>
+                        <option>Kurnool</option>
+                        <option>Nandyal</option>
+                        <option>NTR</option>
+                        <option>Palnadu</option>
+                        <option>Parvathipuram Manyam</option>
+                        <option>Prakasam</option>
+                        <option>Sri Potti Sriramulu Nellore</option>
+                        <option>Sri Sathya Sai</option>
+                        <option>Srikakulam</option>
+                        <option>Tirupati</option>
+                        <option>Visakhapatnam</option>
+                        <option>Vizianagaram</option>
+                        <option>West Godavari</option>
+                        <option>YSR Kadapa</option>
+                    </optgroup>
+
+                    <!-- Arunachal Pradesh -->
+                    <optgroup label="Arunachal Pradesh">
+                        <option>Anjaw</option>
+                        <option>Changlang</option>
+                        <option>East Kameng</option>
+                        <option>East Siang</option>
+                        <option>Itanagar Capital Complex</option>
+                        <option>Kamle</option>
+                        <option>Kra Daadi</option>
+                        <option>Kurung Kumey</option>
+                        <option>Lepa Rada</option>
+                        <option>Lohit</option>
+                        <option>Longding</option>
+                        <option>Lower Dibang Valley</option>
+                        <option>Lower Siang</option>
+                        <option>Lower Subansiri</option>
+                        <option>Namsai</option>
+                        <option>Pakke Kessang</option>
+                        <option>Palin</option>
+                        <option>Shi Yomi</option>
+                        <option>Siang</option>
+                        <option>Tawang</option>
+                        <option>Tirap</option>
+                        <option>Upper Dibang Valley</option>
+                        <option>Upper Siang</option>
+                        <option>Upper Subansiri</option>
+                        <option>West Kameng</option>
+                        <option>West Siang</option>
+                    </optgroup>
+
+                    <!-- Assam -->
+                    <optgroup label="Assam">
+                        <option>Baksa</option>
+                        <option>Barpeta</option>
+                        <option>Biswanath</option>
+                        <option>Bongaigaon</option>
+                        <option>Cachar</option>
+                        <option>Charaideo</option>
+                        <option>Chirang</option>
+                        <option>Darrang</option>
+                        <option>Dhemaji</option>
+                        <option>Dhubri</option>
+                        <option>Dibrugarh</option>
+                        <option>Dima Hasao</option>
+                        <option>Goalpara</option>
+                        <option>Golaghat</option>
+                        <option>Hailakandi</option>
+                        <option>Hojai</option>
+                        <option>Jorhat</option>
+                        <option>Kamrup</option>
+                        <option>Kamrup Metropolitan</option>
+                        <option>Karbi Anglong</option>
+                        <option>Karimganj</option>
+                        <option>Kokrajhar</option>
+                        <option>Lakhimpur</option>
+                        <option>Majuli</option>
+                        <option>Morigaon</option>
+                        <option>Nagaon</option>
+                        <option>Nalbari</option>
+                        <option>Sivasagar</option>
+                        <option>Sonitpur</option>
+                        <option>South Salmara-Mankachar</option>
+                        <option>Tinsukia</option>
+                        <option>Tamulpur</option>
+                        <option>Udalguri</option>
+                        <option>West Karbi Anglong</option>
+                    </optgroup>
+
+                    <!-- Bihar -->
+                    <optgroup label="Bihar">
+                        <option>Araria</option>
+                        <option>Arwal</option>
+                        <option>Aurangabad</option>
+                        <option>Banka</option>
+                        <option>Begusarai</option>
+                        <option>Bhagalpur</option>
+                        <option>Bhojpur</option>
+                        <option>Buxar</option>
+                        <option>Darbhanga</option>
+                        <option>East Champaran</option>
+                        <option>Gaya</option>
+                        <option>Gopalganj</option>
+                        <option>Jamui</option>
+                        <option>Jehanabad</option>
+                        <option>Khagaria</option>
+                        <option>Kishanganj</option>
+                        <option>Kaimur</option>
+                        <option>Katihar</option>
+                        <option>Lakhisarai</option>
+                        <option>Madhepura</option>
+                        <option>Madhubani</option>
+                        <option>Munger</option>
+                        <option>Muzaffarpur</option>
+                        <option>Madhepura</option>
+                        <option>Nalanda</option>
+                        <option>Nawada</option>
+                        <option>Patna</option>
+                        <option>Purnia</option>
+                        <option>Rohtas</option>
+                        <option>Saharsa</option>
+                        <option>Samastipur</option>
+                        <option>Saran</option>
+                        <option>Sheikhpura</option>
+                        <option>Sheohar</option>
+                        <option>Sitamarhi</option>
+                        <option>Siwan</option>
+                        <option>Supaul</option>
+                        <option>Vaishali</option>
+                        <option>West Champaran</option>
+                    </optgroup>
+
+                    <!-- Chhattisgarh -->
+                    <optgroup label="Chhattisgarh">
+                        <option>Balod</option>
+                        <option>Baloda Bazar</option>
+                        <option>Balrampur-Ramanujganj</option>
+                        <option>Bastar</option>
+                        <option>Bemetara</option>
+                        <option>Bijapur</option>
+                        <option>Bilaspur</option>
+                        <option>Dantewada</option>
+                        <option>Dhamtari</option>
+                        <option>Durg</option>
+                        <option>Gariaband</option>
+                        <option>Gaurela-Pendra-Marwahi</option>
+                        <option>Janjgir-Champa</option>
+                        <option>Jashpur</option>
+                        <option>Kabirdham</option>
+                        <option>Kanker</option>
+                        <option>Khairagarh-Chhuikhadan-Gandai</option>
+                        <option>Kondagaon</option>
+                        <option>Korba</option>
+                        <option>Koriya</option>
+                        <option>Mahasamund</option>
+                        <option>Manendragarh-Chirmiri-Bharatpur</option>
+                        <option>Mohla-Manpur-Ambagarh Chowki</option>
+                        <option>Mungeli</option>
+                        <option>Raigarh</option>
+                        <option>Raipur</option>
+                        <option>Rajnandgaon</option>
+                        <option>Sarangarh-Bilaigarh</option>
+                        <option>Sukma</option>
+                        <option>Surajpur</option>
+                        <option>Surguja</option>
+                    </optgroup>
+
+                    <!-- Goa -->
+                    <optgroup label="Goa">
+                        <option>North Goa</option>
+                        <option>South Goa</option>
+                    </optgroup>
+
+                    <!-- Gujarat -->
+                    <optgroup label="Gujarat">
+                        <option>Ahmedabad</option>
+                        <option>Amreli</option>
+                        <option>Anand</option>
+                        <option>Aravalli</option>
+                        <option>Banaskantha</option>
+                        <option>Bharuch</option>
+                        <option>Bhavnagar</option>
+                        <option>Botad</option>
+                        <option>Chhota Udaipur</option>
+                        <option>Dahod</option>
+                        <option>Dang</option>
+                        <option>Devbhoomi Dwarka</option>
+                        <option>Gandhinagar</option>
+                        <option>Gir Somnath</option>
+                        <option>Jamnagar</option>
+                        <option>Junagadh</option>
+                        <option>Kheda</option>
+                        <option>Kutch</option>
+                        <option>Mahisagar</option>
+                        <option>Mehsana</option>
+                        <option>Morbi</option>
+                        <option>Narmada</option>
+                        <option>Navsari</option>
+                        <option>Panchmahal</option>
+                        <option>Patan</option>
+                        <option>Porbandar</option>
+                        <option>Rajkot</option>
+                        <option>Sabarkantha</option>
+                        <option>Surat</option>
+                        <option>Surendranagar</option>
+                        <option>Vadodara</option>
+                        <option>Valsad</option>
+                    </optgroup>
+
+                    <!-- Haryana -->
+                    <optgroup label="Haryana">
+                        <option>Ambala</option>
+                        <option>Bhiwani</option>
+                        <option>Charkhi Dadri</option>
+                        <option>Faridabad</option>
+                        <option>Fatehabad</option>
+                        <option>Gurugram</option>
+                        <option>Hisar</option>
+                        <option>Jhajjar</option>
+                        <option>Jind</option>
+                        <option>Kaithal</option>
+                        <option>Karnal</option>
+                        <option>Kurukshetra</option>
+                        <option>Mahendragarh</option>
+                        <option>Nuh</option>
+                        <option>Palwal</option>
+                        <option>Panchkula</option>
+                        <option>Panipat</option>
+                        <option>Rewari</option>
+                        <option>Rohtak</option>
+                        <option>Sirsa</option>
+                        <option>Sonipat</option>
+                        <option>Yamunanagar</option>
+                    </optgroup>
+
+                    <!-- Himachal Pradesh -->
+                    <optgroup label="Himachal Pradesh">
+                        <option>Bilaspur</option>
+                        <option>Chamba</option>
+                        <option>Hamirpur</option>
+                        <option>Kangra</option>
+                        <option>Kinnaur</option>
+                        <option>Kullu</option>
+                        <option>Lahaul and Spiti</option>
+                        <option>Mandi</option>
+                        <option>Shimla</option>
+                        <option>Sirmaur</option>
+                        <option>Solan</option>
+                        <option>Una</option>
+                    </optgroup>
+
+                    <!-- Jharkhand -->
+                    <optgroup label="Jharkhand">
+                        <option>Bokaro</option>
+                        <option>Chatra</option>
+                        <option>Deoghar</option>
+                        <option>Dhanbad</option>
+                        <option>Dumka</option>
+                        <option>East Singhbhum</option>
+                        <option>Garhwa</option>
+                        <option>Giridih</option>
+                        <option>Godda</option>
+                        <option>Gumla</option>
+                        <option>Hazaribagh</option>
+                        <option>Jamtara</option>
+                        <option>Khunti</option>
+                        <option>Koderma</option>
+                        <option>Latehar</option>
+                        <option>Lohardaga</option>
+                        <option>Pakur</option>
+                        <option>Palamu</option>
+                        <option>Ramgarh</option>
+                        <option>Ranchi</option>
+                        <option>Sahibganj</option>
+                        <option>Seraikela Kharsawan</option>
+                        <option>Simdega</option>
+                        <option>West Singhbhum</option>
+                    </optgroup>
+
+                    <!-- Karnataka -->
+                    <optgroup label="Karnataka">
+                        <option>Bagalkot</option>
+                        <option>Ballari</option>
+                        <option>Belagavi</option>
+                        <option>Bengaluru Rural</option>
+                        <option>Bengaluru Urban</option>
+                        <option>Bidar</option>
+                        <option>Chamarajanagar</option>
+                        <option>Chikkaballapur</option>
+                        <option>Chikkamagaluru</option>
+                        <option>Chitradurga</option>
+                        <option>Dakshina Kannada</option>
+                        <option>Davanagere</option>
+                        <option>Dharwad</option>
+                        <option>Gadag</option>
+                        <option>Hassan</option>
+                        <option>Haveri</option>
+                        <option>Kalaburagi</option>
+                        <option>Kodagu</option>
+                        <option>Kolar</option>
+                        <option>Koppal</option>
+                        <option>Mandya</option>
+                        <option>Mysuru</option>
+                        <option>Raichur</option>
+                        <option>Ramanagara</option>
+                        <option>Shivamogga</option>
+                        <option>Tumakuru</option>
+                        <option>Udupi</option>
+                        <option>Uttara Kannada</option>
+                        <option>Vijayapura</option>
+                        <option>Yadgir</option>
+                    </optgroup>
+
+                    <!-- Kerala -->
+                    <optgroup label="Kerala">
+                        <option>Alappuzha</option>
+                        <option>Ernakulam</option>
+                        <option>Idukki</option>
+                        <option>Kannur</option>
+                        <option>Kasaragod</option>
+                        <option>Kollam</option>
+                        <option>Kottayam</option>
+                        <option>Kozhikode</option>
+                        <option>Malappuram</option>
+                        <option>Palakkad</option>
+                        <option>Pathanamthitta</option>
+                        <option>Thiruvananthapuram</option>
+                        <option>Thrissur</option>
+                        <option>Wayanad</option>
+                    </optgroup>
+
+                    <!-- Madhya Pradesh -->
+                    <optgroup label="Madhya Pradesh">
+                        <option>Agar Malwa</option>
+                        <option>Alirajpur</option>
+                        <option>Anuppur</option>
+                        <option>Ashoknagar</option>
+                        <option>Balaghat</option>
+                        <option>Barwani</option>
+                        <option>Betul</option>
+                        <option>Bhind</option>
+                        <option>Bhopal</option>
+                        <option>Burhanpur</option>
+                        <option>Chhatarpur</option>
+                        <option>Chhindwara</option>
+                        <option>Damoh</option>
+                        <option>Datia</option>
+                        <option>Dewas</option>
+                        <option>Dhar</option>
+                        <option>Dindori</option>
+                        <option>Guna</option>
+                        <option>Gwalior</option>
+                        <option>Harda</option>
+                        <option>Indore</option>
+                        <option>Jabalpur</option>
+                        <option>Jhabua</option>
+                        <option>Katni</option>
+                        <option>Khandwa</option>
+                        <option>Khargone</option>
+                        <option>Maihar</option>
+                        <option>Mandla</option>
+                        <option>Mandsaur</option>
+                        <option>Morena</option>
+                        <option>Narmadapuram</option>
+                        <option>Narsinghpur</option>
+                        <option>Neemuch</option>
+                        <option>Niwari</option>
+                        <option>Panna</option>
+                        <option>Raisen</option>
+                        <option>Rajgarh</option>
+                        <option>Ratlam</option>
+                        <option>Rewa</option>
+                        <option>Sagar</option>
+                        <option>Satna</option>
+                        <option>Sehore</option>
+                        <option>Seoni</option>
+                        <option>Shahdol</option>
+                        <option>Shajapur</option>
+                        <option>Sheopur</option>
+                        <option>Shivpuri</option>
+                        <option>Sidhi</option>
+                        <option>Singrauli</option>
+                        <option>Tikamgarh</option>
+                        <option>Ujjain</option>
+                        <option>Umaria</option>
+                        <option>Vidisha</option>
+                    </optgroup>
+
+                    <!-- Maharashtra -->
+                    <optgroup label="Maharashtra">
+                        <option>Ahmednagar</option>
+                        <option>Akola</option>
+                        <option>Amravati</option>
+                        <option>Aurangabad</option>
+                        <option>Beed</option>
+                        <option>Bhandara</option>
+                        <option>Buldhana</option>
+                        <option>Chandrapur</option>
+                        <option>Dhule</option>
+                        <option>Gadchiroli</option>
+                        <option>Gondia</option>
+                        <option>Hingoli</option>
+                        <option>Jalgaon</option>
+                        <option>Jalna</option>
+                        <option>Kolhapur</option>
+                        <option>Latur</option>
+                        <option>Mumbai City</option>
+                        <option>Mumbai Suburban</option>
+                        <option>Nagpur</option>
+                        <option>Nanded</option>
+                        <option>Nandurbar</option>
+                        <option>Nashik</option>
+                        <option>Osmanabad</option>
+                        <option>Palghar</option>
+                        <option>Parbhani</option>
+                        <option>Pune</option>
+                        <option>Raigad</option>
+                        <option>Ratnagiri</option>
+                        <option>Sangli</option>
+                        <option>Satara</option>
+                        <option>Sindhudurg</option>
+                        <option>Solapur</option>
+                        <option>Thane</option>
+                        <option>Wardha</option>
+                        <option>Washim</option>
+                        <option>Yavatmal</option>
+                    </optgroup>
+
+                    <!-- Manipur -->
+                    <optgroup label="Manipur">
+                        <option>Bishnupur</option>
+                        <option>Chandel</option>
+                        <option>Churachandpur</option>
+                        <option>Imphal East</option>
+                        <option>Imphal West</option>
+                        <option>Jiribam</option>
+                        <option>Kakching</option>
+                        <option>Kamjong</option>
+                        <option>Kangpokpi</option>
+                        <option>Noney</option>
+                        <option>Pherzawl</option>
+                        <option>Senapati</option>
+                        <option>Ukhrul</option>
+                        <option>Tengnoupal</option>
+                    </optgroup>
+
+                    <!-- Meghalaya -->
+                    <optgroup label="Meghalaya">
+                        <option>East Garo Hills</option>
+                        <option>East Jaintia Hills</option>
+                        <option>East Khasi Hills</option>
+                        <option>Eastern West Khasi Hills</option>
+                        <option>North Garo Hills</option>
+                        <option>Ri Bhoi</option>
+                        <option>South Garo Hills</option>
+                        <option>South West Garo Hills</option>
+                        <option>South West Khasi Hills</option>
+                        <option>West Garo Hills</option>
+                        <option>West Jaintia Hills</option>
+                        <option>West Khasi Hills</option>
+                    </optgroup>
+
+                    <!-- Mizoram -->
+                    <optgroup label="Mizoram">
+                        <option>Aizawl</option>
+                        <option>Champhai</option>
+                        <option>Hnahthial</option>
+                        <option>Khawzawl</option>
+                        <option>Kolasib</option>
+                        <option>Lawngtlai</option>
+                        <option>Lunglei</option>
+                        <option>Mamit</option>
+                        <option>Saiha</option>
+                        <option>Saitual</option>
+                        <option>Serchhip</option>
+                    </optgroup>
+
+                    <!-- Nagaland -->
+                    <optgroup label="Nagaland">
+                        <option>Chumoukedima</option>
+                        <option>Dimapur</option>
+                        <option>Kiphire</option>
+                        <option>Kohima</option>
+                        <option>Longleng</option>
+                        <option>Meluri</option>
+                        <option>Mokokchung</option>
+                        <option>Mon</option>
+                        <option>Niuland</option>
+                        <option>Noklak</option>
+                        <option>Peren</option>
+                        <option>Phek</option>
+                        <option>Shamator</option>
+                        <option>Tuensang</option>
+                        <option>Wokha</option>
+                        <option>Zunheboto</option>
+                    </optgroup>
+
+                    <!-- Odisha -->
+                    <optgroup label="Odisha">
+                        <option>Angul</option>
+                        <option>Balangir</option>
+                        <option>Balasore</option>
+                        <option>Bargarh</option>
+                        <option>Bhadrak</option>
+                        <option>Boudh</option>
+                        <option>Cuttack</option>
+                        <option>Deogarh</option>
+                        <option>Dhenkanal</option>
+                        <option>Gajapati</option>
+                        <option>Ganjam</option>
+                        <option>Jagatsinghpur</option>
+                        <option>Jajpur</option>
+                        <option>Jharsuguda</option>
+                        <option>Kalahandi</option>
+                        <option>Kandhamal</option>
+                        <option>Kendrapara</option>
+                        <option>Kendujhar</option>
+                        <option>Khordha</option>
+                        <option>Koraput</option>
+                        <option>Malkangiri</option>
+                        <option>Mayurbhanj</option>
+                        <option>Nabarangpur</option>
+                        <option>Nayagarh</option>
+                        <option>Nuapada</option>
+                        <option>Puri</option>
+                        <option>Rayagada</option>
+                        <option>Sambalpur</option>
+                        <option>Subarnapur</option>
+                        <option>Sundargarh</option>
+                    </optgroup>
+
+                    <!-- Punjab -->
+                    <optgroup label="Punjab">
+                        <option>Amritsar</option>
+                        <option>Bathinda</option>
+                        <option>Faridkot</option>
+                        <option>Fatehgarh Sahib</option>
+                        <option>Fazilka</option>
+                        <option>Ferozepur</option>
+                        <option>Gurdaspur</option>
+                        <option>Hoshiarpur</option>
+                        <option>Jalandhar</option>
+                        <option>Kapurthala</option>
+                        <option>Ludhiana</option>
+                        <option>Malerkotla</option>
+                        <option>Mansa</option>
+                        <option>Moga</option>
+                        <option>Muktsar</option>
+                        <option>Pathankot</option>
+                        <option>Patiala</option>
+                        <option>Rupnagar</option>
+                        <option>Sahibzada Ajit Singh Nagar</option>
+                        <option>Sangrur</option>
+                        <option>Shaheed Bhagat Singh Nagar</option>
+                        <option>Tarn Taran</option>
+                    </optgroup>
+
+                    <!-- Rajasthan -->
+                    <optgroup label="Rajasthan">
+                        <option>Ajmer</option>
+                        <option>Alwar</option>
+                        <option>Balotra</option>
+                        <option>Banswara</option>
+                        <option>Baran</option>
+                        <option>Barmer</option>
+                        <option>Beawar</option>
+                        <option>Bharatpur</option>
+                        <option>Bhilwara</option>
+                        <option>Bikaner</option>
+                        <option>Bundi</option>
+                        <option>Chittorgarh</option>
+                        <option>Churu</option>
+                        <option>Dausa</option>
+                        <option>Deeg</option>
+                        <option>Dholpur</option>
+                        <option>Didwana-Kuchamana</option>
+                        <option>Dungarpur</option>
+                        <option>Hanumangarh</option>
+                        <option>Jaipur</option>
+                        <option>Jaisalmer</option>
+                        <option>Jalore</option>
+                        <option>Jhalawar</option>
+                        <option>Jhunjhunu</option>
+                        <option>Jodhpur</option>
+                        <option>Karauli</option>
+                        <option>Khairthal-Tijara</option>
+                        <option>Kota</option>
+                        <option>Kotputli-Behror</option>
+                        <option>Nagaur</option>
+                        <option>Pali</option>
+                        <option>Pratapgarh</option>
+                        <option>Rajsamand</option>
+                        <option>Salumbar</option>
+                        <option>Sawai Madhopur</option>
+                        <option>Sikar</option>
+                        <option>Sirohi</option>
+                        <option>Sri Ganganagar</option>
+                        <option>Tonk</option>
+                        <option>Udaipur</option>
+                    </optgroup>
+
+                    <!-- Sikkim -->
+                    <optgroup label="Sikkim">
+                        <option>Gangtok</option>
+                        <option>Mangan</option>
+                        <option>Pakyong</option>
+                        <option>Namchi</option>
+                        <option>Soreng</option>
+                        <option>Gyalshing</option>
+                    </optgroup>
+
+                    <!-- Tamil Nadu -->
+                    <optgroup label="Tamil Nadu">
+                        <option>Ariyalur</option>
+                        <option>Chengalpattu</option>
+                        <option>Chennai</option>
+                        <option>Coimbatore</option>
+                        <option>Cuddalore</option>
+                        <option>Dharmapuri</option>
+                        <option>Dindigul</option>
+                        <option>Erode</option>
+                        <option>Kallakurichi</option>
+                        <option>Kancheepuram</option>
+                        <option>Karur</option>
+                        <option>Krishnagiri</option>
+                        <option>Madurai</option>
+                        <option>Mayiladuthurai</option>
+                        <option>Nagapattinam</option>
+                        <option>Namakkal</option>
+                        <option>Nilgiris</option>
+                        <option>Perambalur</option>
+                        <option>Pudukkottai</option>
+                        <option>Ramanathapuram</option>
+                        <option>Ranipet</option>
+                        <option>Salem</option>
+                        <option>Sivaganga</option>
+                        <option>Tenkasi</option>
+                        <option>Thanjavur</option>
+                        <option>Theni</option>
+                        <option>Thoothukudi</option>
+                        <option>Tiruchirappalli</option>
+                        <option>Tirunelveli</option>
+                        <option>Tirupathur</option>
+                        <option>Tiruppur</option>
+                        <option>Tiruvallur</option>
+                        <option>Tiruvannamalai</option>
+                        <option>Tiruvarur</option>
+                        <option>Vellore</option>
+                        <option>Viluppuram</option>
+                        <option>Virudhunagar</option>
+                    </optgroup>
+
+                    <!-- Telangana -->
+                    <optgroup label="Telangana">
+                        <option>Adilabad</option>
+                        <option>Bhadradri Kothagudem</option>
+                        <option>Hyderabad</option>
+                        <option>Jagtial</option>
+                        <option>Jangaon</option>
+                        <option>Jayashankar Bhupalpally</option>
+                        <option>Jogulamba Gadwal</option>
+                        <option>Kamareddy</option>
+                        <option>Karimnagar</option>
+                        <option>Khammam</option>
+                        <option>Komaram Bheem</option>
+                        <option>Mahabubabad</option>
+                        <option>Mahbubnagar</option>
+                        <option>Mancherial</option>
+                        <option>Medak</option>
+                        <option>Medchal-Malkajgiri</option>
+                        <option>Mulugu</option>
+                        <option>Nagarkurnool</option>
+                        <option>Nalgonda</option>
+                        <option>Narayanpet</option>
+                        <option>Nirmal</option>
+                        <option>Nizamabad</option>
+                        <option>Peddapalli</option>
+                        <option>Rajanna Sircilla</option>
+                        <option>Rangareddy</option>
+                        <option>Sangareddy</option>
+                        <option>Siddipet</option>
+                        <option>Suryapet</option>
+                        <option>Vikarabad</option>
+                        <option>Wanaparthy</option>
+                        <option>Warangal</option>
+                        <option>Yadadri Bhuvanagiri</option>
+                    </optgroup>
+
+                    <!-- Tripura -->
+                    <optgroup label="Tripura">
+                        <option>Dhalai</option>
+                        <option>Gomati</option>
+                        <option>Khowai</option>
+                        <option>North Tripura</option>
+                        <option>Sepahijala</option>
+                        <option>South Tripura</option>
+                        <option>Unakoti</option>
+                        <option>West Tripura</option>
+                    </optgroup>
+
+                    <!-- Uttar Pradesh -->
+                    <optgroup label="Uttar Pradesh">
+                        <option>Agra</option>
+                        <option>Aligarh</option>
+                        <option>Ambedkar Nagar</option>
+                        <option>Amethi</option>
+                        <option>Amroha</option>
+                        <option>Auraiya</option>
+                        <option>Ayodhya</option>
+                        <option>Azamgarh</option>
+                        <option>Baghpat</option>
+                        <option>Bahraich</option>
+                        <option>Ballia</option>
+                        <option>Balrampur</option>
+                        <option>Banda</option>
+                        <option>Barabanki</option>
+                        <option>Bareilly</option>
+                        <option>Basti</option>
+                        <option>Bahraich</option>
+                        <option>Bhadohi</option>
+                        <option>Bijnor</option>
+                        <option>Budaun</option>
+                        <option>Bulandshahr</option>
+                        <option>Chandauli</option>
+                        <option>Chitrakoot</option>
+                        <option>Deoria</option>
+                        <option>Etah</option>
+                        <option>Etawah</option>
+                        <option>Farrukhabad</option>
+                        <option>Fatehpur</option>
+                        <option>Firozabad</option>
+                        <option>Gautam Buddha Nagar</option>
+                        <option>Ghaziabad</option>
+                        <option>Ghazipur</option>
+                        <option>Gonda</option>
+                        <option>Gorakhpur</option>
+                        <option>Hamirpur</option>
+                        <option>Hapur</option>
+                        <option>Hardoi</option>
+                        <option>Hathras</option>
+                        <option>Jalaun</option>
+                        <option>Jaunpur</option>
+                        <option>Jhansi</option>
+                        <option>Kannauj</option>
+                        <option>Kanpur Dehat</option>
+                        <option>Kanpur Nagar</option>
+                        <option>Kasganj</option>
+                        <option>Kaushambi</option>
+                        <option>Kushinagar</option>
+                        <option>Lakhimpur Kheri</option>
+                        <option>Lalitpur</option>
+                        <option>Lucknow</option>
+                        <option>Maharajganj</option>
+                        <option>Mahoba</option>
+                        <option>Mainpuri</option>
+                        <option>Mathura</option>
+                        <option>Mau</option>
+                        <option>Meerut</option>
+                        <option>Mirzapur</option>
+                        <option>Moradabad</option>
+                        <option>Muzaffarnagar</option>
+                        <option>Pilibhit</option>
+                        <option>Pratapgarh</option>
+                        <option>Prayagraj</option>
+                        <option>Raebareli</option>
+                        <option>Rampur</option>
+                        <option>Saharanpur</option>
+                        <option>Sambhal</option>
+                        <option>Sant Kabir Nagar</option>
+                        <option>Shahjahanpur</option>
+                        <option>Shamli</option>
+                        <option>Shrawasti</option>
+                        <option>Siddharthnagar</option>
+                        <option>Sitapur</option>
+                        <option>Sonbhadra</option>
+                        <option>Sultanpur</option>
+                        <option>Unnao</option>
+                        <option>Varanasi</option>
+                    </optgroup>
+
+                    <!-- Uttarakhand -->
+                    <optgroup label="Uttarakhand">
+                        <option>Almora</option>
+                        <option>Bageshwar</option>
+                        <option>Chamoli</option>
+                        <option>Champawat</option>
+                        <option>Dehradun</option>
+                        <option>Haridwar</option>
+                        <option>Nainital</option>
+                        <option>Pauri Garhwal</option>
+                        <option>Pithoragarh</option>
+                        <option>Rudraprayag</option>
+                        <option>Tehri Garhwal</option>
+                        <option>Udham Singh Nagar</option>
+                        <option>Uttarkashi</option>
+                    </optgroup>
+
+                    <!-- West Bengal -->
+                    <optgroup label="West Bengal">
+                        <option>Alipurduar</option>
+                        <option>Bankura</option>
+                        <option>Birbhum</option>
+                        <option>Cooch Behar</option>
+                        <option>Darjeeling</option>
+                        <option>Hooghly</option>
+                        <option>Howrah</option>
+                        <option>Jalpaiguri</option>
+                        <option>Jhargram</option>
+                        <option>Kalimpong</option>
+                        <option>Kolkata</option>
+                        <option>Maldah</option>
+                        <option>Murshidabad</option>
+                        <option>Nadia</option>
+                        <option>North 24 Parganas</option>
+                        <option>Paschim Bardhaman</option>
+                        <option>Paschim Medinipur</option>
+                        <option>Purba Bardhaman</option>
+                        <option>Purba Medinipur</option>
+                        <option>Purulia</option>
+                        <option>South 24 Parganas</option>
+                        <option>Uttar Dinajpur</option>
+                        <option>Dakshin Dinajpur</option>
+                    </optgroup>
+
+                    <!-- Union Territories -->
+
+                    <optgroup label="Andaman and Nicobar Islands">
+                        <option>Nicobars</option>
+                        <option>North and Middle Andaman</option>
+                        <option>South Andaman</option>
+                    </optgroup>
+
+                    <optgroup label="Chandigarh">
+                        <option>Chandigarh</option>
+                    </optgroup>
+
+                    <optgroup label="Dadra and Nagar Haveli and Daman and Diu">
+                        <option>Dadra and Nagar Haveli</option>
+                        <option>Daman</option>
+                        <option>Diu</option>
+                    </optgroup>
+
+                    <optgroup label="Delhi">
+                        <option>Central Delhi</option>
+                        <option>East Delhi</option>
+                        <option>New Delhi</option>
+                        <option>North Delhi</option>
+                        <option>North East Delhi</option>
+                        <option>North West Delhi</option>
+                        <option>Shahdara</option>
+                        <option>South Delhi</option>
+                        <option>South East Delhi</option>
+                        <option>South West Delhi</option>
+                        <option>West Delhi</option>
+                    </optgroup>
+
+                    <optgroup label="Jammu and Kashmir">
+                        <option>Anantnag</option>
+                        <option>Bandipora</option>
+                        <option>Baramulla</option>
+                        <option>Budgam</option>
+                        <option>Doda</option>
+                        <option>Ganderbal</option>
+                        <option>Jammu</option>
+                        <option>Kathua</option>
+                        <option>Kishtwar</option>
+                        <option>Kulgam</option>
+                        <optionKupwara< /option>
+                            <option>Poonch</option>
+                            <option>Pulwama</option>
+                            <option>Rajouri</option>
+                            <option>Ramban</option>
+                            <option>Reasi</option>
+                            <option>Samba</option>
+                            <option>Shopian</option>
+                            <option>Srinagar</option>
+                            <option>Udhampur</option>
+                    </optgroup>
+
+                    <optgroup label="Ladakh">
+                        <option>Leh</option>
+                        <option>Kargil</option>
+                    </optgroup>
+
+                    <optgroup label="Lakshadweep">
+                        <option>Agatti</option>
+                        <option>Amini</option>
+                        <option>Andrott</option>
+                        <option>Bitra</option>
+                        <option>Chetlat</option>
+                        <option>Kadmat</option>
+                        <option>Kalpeni</option>
+                        <option>Kavaratti</option>
+                        <option>Minicoy</option>
+                    </optgroup>
+
+                    <optgroup label="Puducherry">
+                        <option>Puducherry</option>
+                        <option>Karaikal</option>
+                        <option>Mahe</option>
+                        <option>Yanam</option>
+                    </optgroup>
+
+                </select>
+
+
+                <label for="taluka">
+                    Taluka
+                </label>
+
+                <input type="text" id="taluka" placeholder="Enter Taluka" required>
+
+
+                <label for="pincode">
+                    PIN Code
+                </label>
+
+                <input type="text" id="pincode" placeholder="Enter 6-digit PIN code" maxlength="6" required>
+
+            </div>
+
+        </div>
+
+
+        <!-- Button -->
+
+        <div class="button-container">
+
+            <button type="submit" class="next-button">
+
+                Next
+
+            </button>
+
+        </div>
+
+    </form>
+
+
+    <script src="ra1.js"></script>
+
+</body>
+
+</html>

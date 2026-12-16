@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PAN Card Application</title>
+
+    <link rel="stylesheet" href="pan1.css">
+   
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header-container">
+
+        <img src="logo.png" class="logo" alt="Government Logo">
+
+        <div class="site-title">
+            <h1>Government Service Portal</h1>
+            <p>A Simple and Secure Digital Service Platform</p>
+            <span>सत्यमेव जयते</span>
+        </div>
+
+    </header>
+
+
+    <!-- Navigation -->
+    <nav class="navigation">
+
+        <div class="text1">
+
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+                Home
+            </a>
+
+            <a href="about.html">
+                <i class="fa-solid fa-circle-info"></i>
+                About
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-landmark"></i>
+                Services
+            </a>
+
+            <a href="complaint-category.html">
+                <i class="fa-solid fa-file-circle-exclamation"></i>
+                Complaints
+            </a>
+
+            <a href="guideline.html">
+                <i class="fa-solid fa-book-open"></i>
+                Guidelines
+            </a>
+
+            <a href="contact.html">
+                <i class="fa-solid fa-envelope"></i>
+                Contact
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Process Bar -->
+    <div class="container1">
+
+        <div class="process">
+
+            <div class="step active">
+                <div class="circle">1</div>
+                <span>Application</span>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="step">
+                <div class="circle">2</div>
+                <span>Additional Details</span>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="step">
+                <div class="circle">3</div>
+                <span>Approval</span>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="step">
+                <div class="circle">4</div>
+                <span>Complete</span>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Page Heading -->
+    <div class="page-heading">
+
+        <h1>PAN Card Application</h1>
+
+        <p>Fill in your personal and contact details correctly!</p>
+
+    </div>
+
+
+    <!-- Application Form -->
+    <form id="panForm">
+
+        <div class="boxes">
+
+
+            <!-- LEFT BOX -->
+            <div class="box">
+
+                <h2>Personal Details</h2>
+
+                <p class="instruction">
+                    Enter your personal information as per your identity proof.
+                </p>
+
+
+                <!-- Full Name -->
+                <label for="fullName">
+                    Full Name:
+                </label>
+
+                <input
+                    type="text"
+                    id="fullName"
+                    name="fullName"
+                    placeholder="Enter your full name"
+                    required>
+
+
+                <!-- Date of Birth -->
+                <label for="dob">
+                    Date of Birth:
+                </label>
+
+                <input
+                    type="date"
+                    id="dob"
+                    name="dob"
+                    required>
+
+
+                <!-- Gender -->
+                <label>
+                    Gender:
+                </label>
+
+                <div class="gender">
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="gender"
+                            value="Male"
+                            required>
+                        Male
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="gender"
+                            value="Female">
+                        Female
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="gender"
+                            value="Transgender">
+                    Other
+                    </label>
+
+                </div>
+
+
+                <!-- Aadhaar -->
+                <label for="aadhaar">
+                    Aadhaar Number:
+                </label>
+
+                <input
+                    type="text"
+                    id="aadhaar"
+                    name="aadhaar"
+                    placeholder="Enter 12-digit Aadhaar number"
+                    maxlength="12"
+                    inputmode="numeric"
+                    required>
+                    <label for="father">
+                    Father Name:
+                </label>
+
+                <input
+                    type="text"
+                    id="father"
+                    name="father"
+                    placeholder="Enter Father Name"
+                  
+                    required>
+                    <label for="Mother">
+                    Mother Name:
+                </label>
+
+                <input
+                    type="text"
+                    id="Mother"
+                    name="Mother"
+                    placeholder="Enter Mother Name"
+                  
+                    required>
+
+
+            </div>
+               
+
+            <!-- RIGHT BOX -->
+            <div class="box">
+
+                <h2>Contact & Address Details</h2>
+
+                <p class="instruction">
+                    Enter your current residential and contact information.
+                </p>
+
+
+                <!-- Residential Address -->
+                <label for="residentialAddress">
+                    Residential Address:
+                </label>
+
+                <textarea
+                    id="residentialAddress"
+                    name="residentialAddress"
+                    placeholder="Enter your complete residential address"
+                    required></textarea>
+
+
+                <!-- Office Address -->
+                <label for="officeAddress">
+                    Office Address (Optional):
+                </label>
+
+                <textarea
+                    id="officeAddress"
+                    name="officeAddress"
+                    placeholder="Enter your office address, if applicable"></textarea>
+
+
+                <!-- Residential Status -->
+                <label for="residentialStatus">
+                    Residential Status:
+                </label>
+
+                <select
+                    id="residentialStatus"
+                    name="residentialStatus"
+                    required>
+
+                    <option value="">Select residential status</option>
+                    <option value="Resident">Resident</option>
+                    <option value="Non-Resident">Non-Resident</option>
+                    <option value="RNOR">
+                        Resident but Not Ordinarily Resident
+                    </option>
+
+                </select>
+
+
+                <!-- Mobile Number -->
+                <label for="mobile">
+                    Mobile Number:
+                </label>
+
+                <input
+                    type="tel"
+                    id="mobile"
+                    name="mobile"
+                    placeholder="Enter your mobile number"
+                    maxlength="10"
+                    inputmode="numeric"
+                    required>
+
+
+                <!-- Email -->
+                <label for="email">
+                    Email ID:
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email address"
+                    required>
+
+
+                <!-- Landline -->
+                <label for="landline">
+                    Landline Number (Optional):
+                </label>
+
+                <input
+                    type="tel"
+                    id="landline"
+                    name="landline"
+                    placeholder="Enter landline number">
+
+            </div>
+
+        </div>
+
+
+        <!-- Buttons -->
+        <div class="button-container">
+
+            <button
+                type="button"
+                class="previous-button"
+                onclick="window.location.href='panreq.html'">
+                Previous
+            </button>
+
+            <button
+                type="submit"
+                class="next-button">
+                Next
+            </button>
+
+        </div>
+
+    </form>
+
+
+    <script src="pan1.js"></script>
+
+</body>
+
+</html>

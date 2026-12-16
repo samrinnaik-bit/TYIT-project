@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Complaint - Step 3</title>
+    <link rel="stylesheet" href="step3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <img src="logo.png" alt="Government Service Portal Logo" class="logo">
+        <div class="site-title">
+            <h1>Government Service Portal</h1>
+            <p>A Simple and Secure Digital Service Platform</p>
+            <span>सत्यमेव जयते</span>
+        </div>
+    </div>
+    <div class="navigation">
+        <nav>
+            <div class="text1">
+                <a href="index.html">
+                    <i class="fa-solid fa-house"></i>
+                    Home
+                </a>
+                <a href="about.html">
+                    <i class="fa-solid fa-circle-info"></i>
+                    About
+                </a>
+                <a href="service.html">
+                    <i class="fa-solid fa-landmark"></i>
+                    Services
+                </a>
+                <a href="complaint-category.html">
+                    <i class="fa-solid fa-file-circle-exclamation"></i>
+                    Complaints
+                </a>
+                <a href="guideline.html">
+                    <i class="fa-solid fa-book-open"></i>
+                    Guidelines
+                </a>
+                <a href="contact.html">
+                    <i class="fa-solid fa-envelope"></i>
+                    Contact
+                </a>
+            </div>
+        </nav>
+    </div>
+    <div class="container1">
+        <div class="process">
+            <div class="step active">
+                <div class="circle">1</div>
+                <p>Complaint Details</p>
+            </div>
+            <div class="line"></div>
+            <div class="step active">
+                <div class="circle">2</div>
+                <p>Location &amp; Proof</p>
+            </div>
+            <div class="line"></div>
+            <div class="step active">
+                <div class="circle">3</div>
+                <p>Approval</p>
+            </div>
+            <div class="line"></div>
+            <div class="step">
+                <div class="circle">4</div>
+                <p>Complete</p>
+            </div>
+        </div>
+    </div>
+    <div class="boxes">
+        <div class="box">
+            <div class="approval-container">
+                <h1>Approval</h1>
+                <h2>Terms and Conditions</h2>
+                <ol class="terms-list">
+        <li>
+            <strong>Verification of Details:</strong>
+            All details in the complaint will be checked for accuracy before action is taken.
+        </li>
+        <li>
+            <strong>Genuine Complaint:</strong>
+            Only genuine complaints should be filed. False or misleading complaints may be rejected.
+        </li>
+        <li>
+            <strong>Correct Information:</strong>
+            You are responsible for giving correct contact details and location of the problem.
+        </li>
+        <li>
+            <strong>Proof and Photos:</strong>
+            Uploaded photos or documents must be real and related to the complaint.
+        </li>
+        <li>
+            <strong>No Guaranteed Resolution:</strong>
+            Filing a complaint does not guarantee immediate resolution. Action depends on verification.
+        </li>
+        <li>
+            <strong>Additional Information:</strong>
+            You may be contacted to provide more details or proof.
+        </li>
+        <li>
+            <strong>Communication:</strong>
+            Check your registered mobile number or email for complaint updates.
+        </li>
+        <li>
+            <strong>Privacy:</strong>
+            Your personal information will be used only for handling this complaint.
+        </li>
+        <li>
+            <strong>Declaration:</strong>
+            You confirm that the information submitted is true to the best of your knowledge.
+        </li>
+                </ol>
+                <form action="complaint-step4.html" method="get">
+                    <label class="agreement">
+                        <input type="checkbox" name="agreement" required>
+                        I have read and agree to the Terms and Conditions, and I confirm that the
+                        information provided in my complaint is accurate.
+                    </label>
+                    <div class="approval-buttons">
+                        <button type="button" class="previous-button" onclick="window.location.href='complaint-step2.html'">Previous</button>
+                        <button type="submit" class="next-button">Next</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="complaint.js"></script>
+</body>
+</html>

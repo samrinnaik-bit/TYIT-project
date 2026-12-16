@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="applicationform.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+    <!-- upper prt logo an navigation -->
+    <div class="container">
+      <img src="logo.png" alt="error
+      " class="logo">
+    <div class="site-title">
+        <h1>Government Service Portal</h1>
+        <p>A Simple and Secure Digital Service Platform</p>
+        <span>सत्यमेव जयते</span>
+    </div>
+    </div>
+    
+
+    <div class="navigation">
+        <nav>
+            <div class="text1">
+
+                <a href="index.html">
+                    <i class="fa-solid fa-house"></i>
+                    Home
+                </a>
+
+                <a href="about.html">
+                    <i class="fa-solid fa-circle-info"></i>
+                    About
+                </a>
+
+                <a href="service.html">
+                    <i class="fa-solid fa-landmark"></i>
+                    Services
+                </a>
+
+                <a href="complaint-category.html">
+                    <i class="fa-solid fa-file-circle-exclamation"></i>
+                    Complaints
+                </a>
+
+                <a href="guideline.html">
+                    <i class="fa-solid fa-book-open"></i>
+                    Guidelines
+                </a>
+
+                <a href="contact.html">
+                    <i class="fa-solid fa-envelope"></i>
+                    Contact
+                </a>
+
+            </div>
+        </nav>
+    </div>
+    <div class="container1">
+
+        <div class="process">
+            <div class="step active">
+                <div class="circle">1</div>
+                <p>Application</p>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="step">
+                <div class="circle">2</div>
+                <p>Additional Details</p>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="step">
+                <div class="circle">3</div>
+                <p>Approval</p>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="step">
+                <div class="circle">4</div>
+                <p>Complete</p>
+            </div>
+        </div>
+    </div>
+    <div class="boxes">
+        <div class="box">
+            <h1>Personal Details</h1>
+            <span>Fill in your personal details correctly!</span>
+            <br><br>
+            <form id="addressForm">
+                Full Name:(As on Identity proof)
+                <br><br> <input type="text" id="name" placeholder="Enter your full name name" fullname"
+                    required><br><br>
+                Date of Birth:
+                <br><br><input type="date" id="dob" placeholder="Enter your date of birth name" dob" required><br><br>
+                Gender:
+                <input type="radio" id="gen" name="gender" value="male" required> Male
+                <input type="radio" id="gen" name="gender" value="female" required> Female<br><br>
+                Mobile Number:
+                <br><br><input type="text" id="mobile" placeholder="Enter your mobile number name" mobile"
+                    required><br><br>
+                Email:
+                <br><br><input type="email" id="email" placeholder="Enter your email address" name="email"
+                    required><br><br>
+            </form>
+            <button class="next-button" onclick="window.location.href='required.html'">Back</button>
+        </div>
+        <div class="box1">
+            <!-- <h1>Personal Details</h1>
+        <span>Fill in your personal details correctly!</span> -->
+            <form id="detailsForm">
+                Father/Mother Full Name:(As on Identity proof)
+                <br><br> <input type="text" id="name" placeholder="Enter your father/mother name" name="fullname"
+                    required><br><br>
+                Adhar Card Number(optional):
+                <br><br><input type="text" id="adc" placeholder="Enter your Aadhar card number" name="adhar"><br><br>
+                Resedential Address:<br><br>
+                <textarea placeholder="Enter your text here"></textarea><br><br><br>
+                 <button type="button" class="next-button1" onclick="checkForms()">
+    Next
+</button>
+               </form>
+
+        </div>
+    </div>
+   
+   <script>
+    function checkForms() {
+        const addressForm = document.getElementById("addressForm");
+        const detailsForm = document.getElementById("detailsForm");
+
+        if (!addressForm.checkValidity()) {
+            addressForm.reportValidity();
+            return;
+        }
+
+        if (!detailsForm.checkValidity()) {
+            detailsForm.reportValidity();
+            return;
+        }
+
+        window.location.href = "voter2.html";
+    }
+</script>
+</body>
+
+</html>

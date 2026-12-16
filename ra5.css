@@ -1,0 +1,708 @@
+body {
+
+    margin: 0;
+
+    background-image: url("images/img.png");
+
+    background-repeat: no-repeat;
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-attachment: fixed;
+
+    font-family: Arial, sans-serif;
+
+}
+
+
+
+/* HEADER */
+
+.header-container {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    width: 100%;
+
+    min-height: 128px;
+
+    height: auto;
+
+    padding: 10px 30px;
+
+    box-sizing: border-box;
+
+}
+
+
+.logo {
+
+    width: 100%;
+
+    max-width: 100px;
+
+    height: auto;
+
+    object-fit: contain;
+
+}
+
+
+.site-title h1 {
+
+    font-size: 28px;
+
+    color: #2F4F46;
+
+    margin: 0;
+
+}
+
+
+.site-title p {
+
+    font-size: 16px;
+
+    color: #2F4F46;
+
+    margin: 8px 0;
+
+}
+
+
+.site-title span {
+
+    font-size: 14px;
+
+    color: #2F4F46;
+
+}
+
+
+
+/* NAVIGATION */
+
+.navigation {
+
+    border: 2px solid black;
+
+    width: 100%;
+
+    min-height: 110px;
+
+    height: auto;
+
+    border-radius: 20px;
+
+    background-color: #2F4F46;
+
+    margin-top: 14px;
+
+}
+
+
+.text1 {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 176px;
+
+    width: 100%;
+
+    padding: 36px;
+
+    box-sizing: border-box;
+
+}
+
+
+.text1 a {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    text-decoration: none;
+
+    color: rgb(239, 237, 237);
+
+    font-size: 20px;
+
+}
+
+
+.text1 a i {
+
+    font-size: 20px;
+
+}
+
+
+.text1 a:hover {
+
+    color: #D5E1D8;
+
+}
+
+
+
+/* PROCESS BAR */
+
+.container1 {
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    width: 100%;
+
+}
+
+
+.process {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    padding: 20px;
+
+    max-width: 1000px;
+
+    width: 100%;
+
+    margin: auto;
+
+    box-sizing: border-box;
+
+}
+
+
+.step {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    text-align: center;
+
+    gap: 7px;
+
+    color: #2F4F46;
+
+}
+
+
+.circle {
+
+    width: 40px;
+
+    height: 40px;
+
+    border: 2px solid #2F4F46;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 18px;
+
+    background-color: white;
+
+}
+
+
+.step.active .circle {
+
+    background-color: #2F4F46;
+
+    color: white;
+
+}
+
+
+.step span {
+
+    font-size: 16px;
+
+    white-space: nowrap;
+
+}
+
+
+.line {
+
+    height: 3px;
+
+    width: 80px;
+
+    background-color: #b7c7bd;
+
+}
+
+
+.active-line {
+
+    background-color: #2F4F46;
+
+}
+
+
+
+/* MAIN */
+
+.main {
+
+    min-height: 650px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 50px 20px;
+
+    box-sizing: border-box;
+
+}
+
+
+
+/* SUCCESS CARD */
+
+.success-container {
+
+    width: 100%;
+
+    max-width: 850px;
+
+    min-height: 550px;
+
+    background-color: white;
+
+    border: 2px solid black;
+
+    border-radius: 25px;
+
+    padding: 40px;
+
+    text-align: center;
+
+    box-sizing: border-box;
+
+}
+
+
+
+/* SUCCESS ICON */
+
+.success-icon {
+
+    font-size: 75px;
+
+    color: #2F4F46;
+
+    margin-bottom: 15px;
+
+}
+
+
+.success-container h1 {
+
+    font-size: 34px;
+
+    color: #2F4F46;
+
+    margin: 10px 0 20px;
+
+}
+
+
+.success-container p {
+
+    font-size: 20px;
+
+    line-height: 1.6;
+
+    color: #333;
+
+}
+
+
+.success-message {
+
+    font-size: 21px !important;
+
+}
+
+
+
+/* NOTICE */
+
+.notice {
+
+    margin-top: 30px;
+
+    padding: 25px;
+
+    border: 2px solid #2F4F46;
+
+    border-radius: 18px;
+
+    background-color: #f3f7f4;
+
+    text-align: left;
+
+}
+
+
+.notice h2 {
+
+    color: #2F4F46;
+
+    font-size: 25px;
+
+    margin-top: 0;
+
+}
+
+
+.notice h2 i {
+
+    margin-right: 8px;
+
+}
+
+
+.notice ul {
+
+    padding-left: 25px;
+
+}
+
+
+.notice li {
+
+    font-size: 18px;
+
+    line-height: 1.7;
+
+    margin-bottom: 8px;
+
+}
+
+
+
+/* REFERENCE */
+
+.reference {
+
+    margin-top: 30px;
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    background-color: #f8faf8;
+
+    border: 1px solid #2F4F46;
+
+}
+
+
+.reference h3 {
+
+    margin-top: 0;
+
+    color: #2F4F46;
+
+    font-size: 23px;
+
+}
+
+
+.reference p {
+
+    font-size: 18px;
+
+}
+
+
+.reference-number {
+
+    display: inline-block;
+
+    padding: 12px 25px;
+
+    border: 2px solid #2F4F46;
+
+    border-radius: 10px;
+
+    font-size: 24px;
+
+    font-weight: bold;
+
+    color: #2F4F46;
+
+    background-color: white;
+
+    letter-spacing: 2px;
+
+}
+
+
+.small-text {
+
+    font-size: 15px !important;
+
+}
+
+
+
+/* BUTTON */
+
+.button-container {
+
+    display: flex;
+
+    justify-content: center;
+
+    margin-top: 30px;
+
+}
+
+
+.my-button {
+
+    width: 260px;
+
+    height: 62px;
+
+    background-color: #2F4F46;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 20px;
+
+    font-size: 21px;
+
+    cursor: pointer;
+
+}
+
+
+.my-button:hover {
+
+    background-color: #1f3932;
+
+}
+
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .text1 {
+
+        gap: 30px;
+
+    }
+
+}
+
+
+
+@media (max-width: 600px) {
+
+    .header-container {
+
+        padding: 10px 15px;
+
+    }
+
+
+    .logo {
+
+        max-width: 65px;
+
+    }
+
+
+    .site-title h1 {
+
+        font-size: 19px;
+
+    }
+
+
+    .site-title p {
+
+        font-size: 12px;
+
+    }
+
+
+    .site-title span {
+
+        font-size: 11px;
+
+    }
+
+
+    .navigation {
+
+        min-height: auto;
+
+    }
+
+
+    .text1 {
+
+        gap: 20px;
+
+        padding: 20px 10px;
+
+    }
+
+
+    .text1 a {
+
+        font-size: 16px;
+
+    }
+
+
+    .process {
+
+        overflow-x: auto;
+
+        justify-content: flex-start;
+
+    }
+
+
+    .circle {
+
+        width: 32px;
+
+        height: 32px;
+
+        font-size: 14px;
+
+    }
+
+
+    .step span {
+
+        font-size: 12px;
+
+    }
+
+
+    .line {
+
+        width: 40px;
+
+    }
+
+
+    .main {
+
+        padding: 30px 15px;
+
+    }
+
+
+    .success-container {
+
+        padding: 25px 18px;
+
+    }
+
+
+    .success-container h1 {
+
+        font-size: 26px;
+
+    }
+
+
+    .success-icon {
+
+        font-size: 60px;
+
+    }
+
+
+    .success-container p {
+
+        font-size: 17px;
+
+    }
+
+
+    .notice {
+
+        padding: 18px;
+
+    }
+
+
+    .notice h2 {
+
+        font-size: 21px;
+
+    }
+
+
+    .notice li {
+
+        font-size: 16px;
+
+    }
+
+
+    .reference-number {
+
+        font-size: 19px;
+
+    }
+
+
+    .my-button {
+
+        width: 100%;
+
+    }
+
+}

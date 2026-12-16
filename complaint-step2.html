@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Complaint - Step 2</title>
+    <link rel="stylesheet" href="step2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <img src="logo.png" alt="Government Service Portal Logo" class="logo">
+        <div class="site-title">
+            <h1>Government Service Portal</h1>
+            <p>A Simple and Secure Digital Service Platform</p>
+            <span>सत्यमेव जयते</span>
+        </div>
+    </div>
+    <div class="navigation">
+        <nav>
+            <div class="text1">
+                <a href="index.html">
+                    <i class="fa-solid fa-house"></i>
+                    Home
+                </a>
+                <a href="about.html">
+                    <i class="fa-solid fa-circle-info"></i>
+                    About
+                </a>
+                <a href="service.html">
+                    <i class="fa-solid fa-landmark"></i>
+                    Services
+                </a>
+                <a href="complaint-category.html">
+                    <i class="fa-solid fa-file-circle-exclamation"></i>
+                    Complaints
+                </a>
+                <a href="guideline.html">
+                    <i class="fa-solid fa-book-open"></i>
+                    Guidelines
+                </a>
+                <a href="contact.html">
+                    <i class="fa-solid fa-envelope"></i>
+                    Contact
+                </a>
+            </div>
+        </nav>
+    </div>
+    <div class="container1">
+        <div class="process">
+            <div class="step active">
+                <div class="circle">1</div>
+                <p>Complaint Details</p>
+            </div>
+            <div class="line"></div>
+            <div class="step active">
+                <div class="circle">2</div>
+                <p>Location &amp; Proof</p>
+            </div>
+            <div class="line"></div>
+            <div class="step">
+                <div class="circle">3</div>
+                <p>Approval</p>
+            </div>
+            <div class="line"></div>
+            <div class="step">
+                <div class="circle">4</div>
+                <p>Complete</p>
+            </div>
+        </div>
+    </div>
+    <div class="boxes">
+        <div class="box">
+            <h1>Location Details</h1>
+            <span>Where is the problem located?</span>
+            <br><br>
+            <form id="addressForm">
+                Area / Locality
+                <br><br><input type="text" id="area" name="area" placeholder="Enter area / locality" required><br><br>
+                Street / Road Name
+                <br><br><input type="text" id="street" name="street" placeholder="Enter street / road name" required><br><br>
+                Nearby Landmark
+                <br><br><input type="text" id="landmark" name="landmark" placeholder="Enter a nearby landmark" required><br><br>
+                <div class="address-row">
+                    <div class="address-field">
+                        City/Town
+                        <br><br>
+                        <select id="city" name="city" required>
+                            <option value="">Select your city/town</option>
+                            <optgroup label="Maharashtra">
+                                <option value="Mumbai">Mumbai</option>
+                                <option value="Thane">Thane</option>
+                                <option value="Navi Mumbai">Navi Mumbai</option>
+                                <option value="Mira-Bhayandar">Mira-Bhayandar</option>
+                                <option value="Vasai-Virar">Vasai-Virar</option>
+                                <option value="Kalyan-Dombivli">Kalyan-Dombivli</option>
+                                <option value="Pune">Pune</option>
+                                <option value="Nagpur">Nagpur</option>
+                                <option value="Nashik">Nashik</option>
+                            </optgroup>
+                            <optgroup label="Other">
+                                <option value="Delhi">Delhi</option>
+                                <option value="Bengaluru">Bengaluru</option>
+                                <option value="Ahmedabad">Ahmedabad</option>
+                                <option value="Other">Other</option>
+                            </optgroup>
+                        </select>
+                    </div>
+                    <div class="address-field">
+                        Pincode
+                        <br><br>
+                        <input type="text" id="pin" name="pin" placeholder="6 digit pincode" pattern="[0-9]{6}"
+                            title="Enter a 6 digit pincode" required style="height:58px;font-size:20px;border-radius:20px;box-sizing:border-box;padding:15px;">
+                    </div>
+                </div>
+            </form>
+        </div>
+        <div class="box1">
+            <form id="detailsForm">
+                <label for="photo">Upload Photo / Proof<br><br>(JPG, PNG or PDF, maximum 5 files):</label>
+                <br><br>
+                <input type="file" id="photo" name="photo" accept="image/*,.pdf" multiple required>
+                <p id="file-list">No files selected</p>
+                <br>
+                <button type="button" class="previous-button1" onclick="window.location.href='complaint-form.html'">previous</button>
+                <br><br>
+                <button type="button" class="next-button1" onclick="checkForms('addressForm','detailsForm','complaint-step3.html')">Next</button>
+            </form>
+        </div>
+    </div>
+    <script>
+        const photoInput = document.getElementById("photo");
+        const fileList = document.getElementById("file-list");
+        photoInput.addEventListener("change", function () {
+            const files = photoInput.files;
+            if (files.length > 5) {
+                alert("You can upload a maximum of 5 files.");
+                photoInput.value = "";
+                fileList.textContent = "No files selected";
+                return;
+            }
+            fileList.innerHTML = "";
+            if (files.length === 0) { fileList.textContent = "No files selected"; return; }
+            for (let i = 0; i < files.length; i++) {
+                const item = document.createElement("p");
+                item.textContent = (i + 1) + ". " + files[i].name;
+                fileList.appendChild(item);
+            }
+        });
+    </script>
+    <script src="complaint.js"></script>
+</body>
+</html>

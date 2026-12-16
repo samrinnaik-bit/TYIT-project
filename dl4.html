@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Driving Licence - Review & Declaration</title>
+
+    <link rel="stylesheet" href="dl4.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header-container">
+
+        <img src="logo.png" alt="Government Logo" class="logo">
+
+        <div class="site-title">
+            <h1>Government Service Portal</h1>
+            <p>A Simple and Secure Digital Service Platform</p>
+            <span>सत्यमेव जयते</span>
+        </div>
+
+    </header>
+
+
+    <!-- Navigation -->
+    <nav class="navigation">
+
+        <div class="text1">
+
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+                Home
+            </a>
+
+            <a href="about.html">
+                <i class="fa-solid fa-circle-info"></i>
+                About
+            </a>
+
+            <a href="service.html">
+                <i class="fa-solid fa-landmark"></i>
+                Services
+            </a>
+
+            <a href="complaint-category.html">
+                <i class="fa-solid fa-file-circle-exclamation"></i>
+                Complaints
+            </a>
+
+            <a href="guideline.html">
+                <i class="fa-solid fa-book-open"></i>
+                Guidelines
+            </a>
+
+            <a href="contact.html">
+                <i class="fa-solid fa-envelope"></i>
+                Contact
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Process Bar -->
+    <div class="process">
+
+        <div class="step active">
+            <div class="circle">1</div>
+            <span>Application</span>
+        </div>
+
+        <div class="line active-line"></div>
+
+        <div class="step active">
+            <div class="circle">2</div>
+            <span>Licence Details</span>
+        </div>
+
+        <div class="line active-line"></div>
+
+        <div class="step active">
+            <div class="circle">3</div>
+            <span>Documents</span>
+        </div>
+
+        <div class="line active-line"></div>
+
+        <div class="step active">
+            <div class="circle">4</div>
+            <span>Review</span>
+        </div>
+
+        <div class="line"></div>
+
+        <div class="step">
+            <div class="circle">5</div>
+            <span>Complete</span>
+        </div>
+
+    </div>
+
+
+    <!-- Page Heading -->
+    <div class="heading">
+
+        <h1>Review & Declaration</h1>
+
+        <p>
+            Review your application details carefully before submitting.
+        </p>
+
+    </div>
+
+
+    <!-- Main Form -->
+    <form id="dlForm4">
+
+        <div class="boxes">
+
+
+            <!-- Left Box -->
+            <div class="box">
+
+                <h2>Application Review</h2>
+
+                <div class="review-section">
+
+                    <h3>Personal Details</h3>
+
+                    <p>
+                        Please ensure that your name, date of birth,
+                        address and other personal information are correct.
+                    </p>
+
+                </div>
+
+
+                <div class="review-section">
+
+                    <h3>Licence Details</h3>
+
+                    <p>
+                        Check the selected licence type and vehicle class.
+                        Make sure the information about your previous
+                        Learner's Licence, if applicable, is correct.
+                    </p>
+
+                </div>
+
+
+                <div class="review-section">
+
+                    <h3>Document Details</h3>
+
+                    <p>
+                        Confirm that the required documents have been
+                        uploaded correctly and are clear and valid.
+                    </p>
+
+                </div>
+
+
+                <div class="review-section notice">
+
+                    <strong>Important:</strong>
+
+                    <p>
+                        Carefully review all information before submitting
+                        your application. Incorrect or incomplete information
+                        may require correction or further verification.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Right Box -->
+            <div class="box">
+
+                <h2>Declaration & Confirmation</h2>
+
+                <p class="declaration-text">
+
+                    I hereby declare that the information provided by me
+                    in this application is true and correct to the best
+                    of my knowledge and belief.
+
+                </p>
+
+                <p class="declaration-text">
+
+                    I understand that the information and documents submitted
+                    may be verified by the concerned authorities and that
+                    further information or documents may be required where
+                    applicable.
+
+                </p>
+
+
+                <div class="checkbox-container">
+
+                    <input type="checkbox" id="declaration">
+
+                    <label for="declaration">
+                        I agree to the declaration and confirm that all
+                        information provided in my application is correct.
+                    </label>
+
+                </div>
+
+
+                <div class="final-info">
+
+                    <h3>Before Submission</h3>
+
+                    <ul>
+                        <li>Check all personal details.</li>
+                        <li>Check your licence and vehicle class details.</li>
+                        <li>Make sure uploaded documents are correct.</li>
+                        <li>Read the declaration carefully.</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Buttons -->
+        <div class="button-container">
+
+            <button type="button"
+                class="previous-button"
+                onclick="window.location.href='dl3.html'">
+                Previous
+            </button>
+
+            <button type="submit"
+                class="next-button">
+                Submit Application
+            </button>
+
+        </div>
+
+    </form>
+
+
+    <script src="dl4.js"></script>
+
+</body>
+
+</html>

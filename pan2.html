@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PAN Card - Additional Details</title>
+
+    <link rel="stylesheet" href="pan2.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header class="header-container">
+
+        <img src="logo.png" class="logo" alt="Government Logo">
+
+        <div class="site-title">
+
+            <h1>Government Service Portal</h1>
+
+            <p>A Simple and Secure Digital Service Platform</p>
+
+            <span>सत्यमेव जयते</span>
+
+        </div>
+
+    </header>
+
+
+    <!-- Navigation -->
+
+    <nav class="navigation">
+
+        <div class="text1">
+
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+                Home
+            </a>
+
+            <a href="about.html">
+                <i class="fa-solid fa-circle-info"></i>
+                About
+            </a>
+
+            <a href="service.html">
+                <i class="fa-solid fa-landmark"></i>
+                Services
+            </a>
+
+            <a href="complaint-category.html">
+                <i class="fa-solid fa-file-circle-exclamation"></i>
+                Complaints
+            </a>
+
+            <a href="guideline.html">
+                <i class="fa-solid fa-book-open"></i>
+                Guidelines
+            </a>
+
+            <a href="contact.html">
+                <i class="fa-solid fa-envelope"></i>
+                Contact
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Process Bar -->
+
+    <div class="container1">
+
+        <div class="process">
+
+            <div class="step">
+
+                <div class="circle">1</div>
+
+                <span>Application</span>
+
+            </div>
+
+
+            <div class="line"></div>
+
+
+            <div class="step active">
+
+                <div class="circle">2</div>
+
+                <span>Additional Details</span>
+
+            </div>
+
+
+            <div class="line"></div>
+
+
+            <div class="step">
+
+                <div class="circle">3</div>
+
+                <span>Approval</span>
+
+            </div>
+
+
+            <div class="line"></div>
+
+
+            <div class="step">
+
+                <div class="circle">4</div>
+
+                <span>Complete</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Heading -->
+
+    <div class="page-heading">
+
+        <h1>Additional PAN Details</h1>
+
+        <p>Provide the additional information required for your PAN application.</p>
+
+    </div>
+
+
+    <!-- Form -->
+
+    <form id="panForm2">
+
+        <div class="boxes">
+
+
+            <!-- LEFT BOX -->
+
+            <div class="box">
+
+                <h2>Source of Income</h2>
+
+                <p class="instruction">
+                    Select the source or sources of income applicable to you.
+                </p>
+
+
+                <div class="income-options">
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            name="income"
+                            value="Salary">
+                        Salary
+                    </label>
+
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            name="income"
+                            value="Business">
+                        Income from Business / Profession
+                    </label>
+
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            name="income"
+                            value="House Property">
+                        Income from House Property
+                    </label>
+
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            name="income"
+                            value="Capital Gains">
+                        Capital Gains
+                    </label>
+
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            name="income"
+                            value="Other Sources">
+                        Income from Other Sources
+                    </label>
+
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            name="income"
+                            value="No Income">
+                        No Income
+                    </label>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT BOX -->
+
+            <div class="box">
+
+                <h2>Previous PAN Details</h2>
+
+                <p class="instruction">
+                    Provide details if a PAN has previously been allotted to you.
+                </p>
+
+
+                <label>
+                    Have you ever been allotted a PAN?
+                </label>
+
+
+                <div class="pan-choice">
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="previousPan"
+                            value="Yes"
+                            id="panYes"
+                            required>
+                        Yes
+                    </label>
+
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="previousPan"
+                            value="No"
+                            id="panNo">
+                        No
+                    </label>
+
+                </div>
+
+
+                <!-- Previous PAN Number -->
+
+                <div id="previousPanDetails">
+
+                    <label for="previousPanNumber">
+                        Previous PAN Number:
+                    </label>
+
+                    <input
+                        type="text"
+                        id="previousPanNumber"
+                        name="previousPanNumber"
+                        placeholder="Enter your previous PAN number"
+                        maxlength="10"
+                        style="text-transform: uppercase;">
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Buttons -->
+
+        <div class="button-container">
+
+            <button
+                type="button"
+                class="previous-button"
+                onclick="window.location.href='pan1.html'">
+
+                Previous
+
+            </button>
+
+
+            <button
+                type="submit"
+                class="next-button">
+
+                Next
+
+            </button>
+
+        </div>
+
+    </form>
+
+
+    <script src="pan2.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Driving Licence Application</title>
+
+    <link rel="stylesheet" href="dl1.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- Header -->
+
+    <header class="header-container">
+
+        <img src="logo.png"
+             class="logo"
+             alt="Government Logo">
+
+
+        <div class="site-title">
+
+            <h1>Government Service Portal</h1>
+
+            <p>A Simple and Secure Digital Service Platform</p>
+
+            <span>सत्यमेव जयते</span>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- Navigation -->
+
+    <nav class="navigation">
+
+        <div class="text1">
+
+
+            <a href="index.html">
+
+                <i class="fa-solid fa-house"></i>
+
+                Home
+
+            </a>
+
+
+            <a href="about.html">
+
+                <i class="fa-solid fa-circle-info"></i>
+
+                About
+
+            </a>
+
+
+            <a href="service.html">
+
+                <i class="fa-solid fa-landmark"></i>
+
+                Services
+
+            </a>
+
+
+            <a href="complaint-category.html">
+
+                <i class="fa-solid fa-file-circle-exclamation"></i>
+
+                Complaints
+
+            </a>
+
+
+            <a href="guideline.html">
+
+                <i class="fa-solid fa-book-open"></i>
+
+                Guidelines
+
+            </a>
+
+
+            <a href="contact.html">
+
+                <i class="fa-solid fa-envelope"></i>
+
+                Contact
+
+            </a>
+
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- Process Bar -->
+
+    <div class="container1">
+
+        <div class="process">
+
+
+            <div class="step active">
+
+                <div class="circle">1</div>
+
+                <span>Application</span>
+
+            </div>
+
+
+            <div class="line"></div>
+
+
+            <div class="step">
+
+                <div class="circle">2</div>
+
+                <span>Licence Details</span>
+
+            </div>
+
+
+            <div class="line"></div>
+
+
+            <div class="step">
+
+                <div class="circle">3</div>
+
+                <span>Documents</span>
+
+            </div>
+
+
+            <div class="line"></div>
+
+
+            <div class="step">
+
+                <div class="circle">4</div>
+
+                <span>Review</span>
+
+            </div>
+
+
+            <div class="line"></div>
+
+
+            <div class="step">
+
+                <div class="circle">5</div>
+
+                <span>Complete</span>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+
+    <!-- Heading -->
+
+    <div class="page-heading">
+
+        <h1>Driving Licence Application</h1>
+
+        <p>
+            Enter your personal and contact details correctly.
+        </p>
+
+    </div>
+
+
+
+    <!-- Form -->
+
+    <form id="dlForm1">
+<div class="information">
+
+    <!-- <h2>Important Information</h2>
+
+    <ul>
+
+        <li>
+            Enter your details exactly as shown on your supporting documents.
+        </li>
+
+        <li>
+            Ensure your mobile number and email address are active.
+        </li>
+
+        <li>
+            Check your personal and address details carefully before proceeding.
+        </li>
+
+        <li>
+            Keep your supporting documents ready for the next step.
+        </li>
+
+    </ul>
+
+</div> -->
+
+        <div class="boxes">
+
+
+            <!-- Personal Details -->
+
+            <div class="box">
+
+                <h2>Personal Details</h2>
+
+
+                <label for="fullName">
+                    Full Name:
+                </label>
+
+                <input
+                    type="text"
+                    id="fullName"
+                    name="fullName"
+                    placeholder="Enter your full name"
+                    required>
+
+
+                <label for="parentName">
+                    Parent / Guardian Name:
+                </label>
+
+                <input
+                    type="text"
+                    id="parentName"
+                    name="parentName"
+                    placeholder="Enter parent or guardian name"
+                    required>
+
+
+                <label for="dob">
+                    Date of Birth:
+                </label>
+
+                <input
+                    type="date"
+                    id="dob"
+                    name="dob"
+                    required>
+
+
+                <label>
+                    Gender:
+                </label>
+
+
+                <div class="gender">
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="gender"
+                            value="Male"
+                            required>
+
+                        Male
+                    </label>
+
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="gender"
+                            value="Female">
+
+                        Female
+                    </label>
+
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="gender"
+                            value="Transgender">
+
+                        Transgender
+                    </label>
+
+                </div>
+
+
+                <label for="education">
+                    Educational Qualification:
+                </label>
+
+                <select
+                    id="education"
+                    name="education"
+                    required>
+
+                    <option value="">
+                        Select qualification
+                    </option>
+
+                    <option value="Below 10th">
+                        Below 10th
+                    </option>
+
+                    <option value="10th">
+                        10th
+                    </option>
+
+                    <option value="12th">
+                        12th
+                    </option>
+
+                    <option value="Graduate">
+                        Graduate
+                    </option>
+
+                    <option value="Post Graduate">
+                        Post Graduate
+                    </option>
+
+                    <option value="Other">
+                        Other
+                    </option>
+
+                </select>
+
+
+                <label for="identificationMark">
+                    Identification Mark:
+                </label>
+
+                <input
+                    type="text"
+                    id="identificationMark"
+                    name="identificationMark"
+                    placeholder="Enter identification mark"
+                    required>
+
+            </div>
+
+
+
+            <!-- Contact & Address -->
+
+            <div class="box">
+
+                <h2>Contact & Address Details</h2>
+
+
+                <label for="mobile">
+                    Mobile Number:
+                </label>
+
+                <input
+                    type="tel"
+                    id="mobile"
+                    name="mobile"
+                    placeholder="Enter 10-digit mobile number"
+                    maxlength="10"
+                    required>
+
+
+                <label for="email">
+                    Email ID:
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email address"
+                    required>
+
+
+                <label for="address">
+                    Present Address:
+                </label>
+
+                <textarea
+                    id="address"
+                    name="address"
+                    placeholder="Enter your present address"
+                    required></textarea>
+
+
+                <label for="permanentAddress">
+                    Permanent Address:
+                </label>
+
+                <textarea
+                    id="permanentAddress"
+                    name="permanentAddress"
+                    placeholder="Enter your permanent address"
+                    required></textarea>
+
+
+                <label for="state">
+                    State:
+                </label>
+
+                <select
+                    id="state"
+                    name="state"
+                    required>
+
+                    <option value="">
+                        Select State
+                    </option>
+
+                    <option value="Maharashtra">
+                        Maharashtra
+                    </option>
+
+                    <option value="Gujarat">
+                        Gujarat
+                    </option>
+
+                    <option value="Goa">
+                        Goa
+                    </option>
+
+                    <option value="Karnataka">
+                        Karnataka
+                    </option>
+
+                    <option value="Other">
+                        Other
+                    </option>
+
+                </select>
+
+
+                <label for="district">
+                    District:
+                </label>
+
+                <input
+                    type="text"
+                    id="district"
+                    name="district"
+                    placeholder="Enter district"
+                    required>
+
+
+                <label for="pincode">
+                    PIN Code:
+                </label>
+
+                <input
+                    type="text"
+                    id="pincode"
+                    name="pincode"
+                    placeholder="Enter 6-digit PIN code"
+                    maxlength="6"
+                    required>
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- Button -->
+
+        <div class="button-container">
+
+            <button
+                type="submit"
+                class="next-button">
+
+                Next
+
+            </button>
+
+        </div>
+
+
+    </form>
+
+
+
+    <script src="dl1.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ration Card - Documents</title>
+
+    <link rel="stylesheet" href="ra3.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <div class="header-container">
+
+        <img src="logo.png" alt="Government Logo" class="logo">
+
+        <div class="site-title">
+            <h1>Government Service Portal</h1>
+            <p>A Simple and Secure Digital Service Platform</p>
+            <span>सत्यमेव जयते</span>
+        </div>
+
+    </div>
+
+
+    <!-- Navigation -->
+
+    <div class="navigation">
+
+        <div class="text1">
+
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+                Home
+            </a>
+
+            <a href="about.html">
+                <i class="fa-solid fa-circle-info"></i>
+                About
+            </a>
+
+            <a href="service.html">
+                <i class="fa-solid fa-landmark"></i>
+                Services
+            </a>
+
+            <a href="complaint-category.html">
+                <i class="fa-solid fa-file-circle-exclamation"></i>
+                Complaints
+            </a>
+
+            <a href="guideline.html">
+                <i class="fa-solid fa-book-open"></i>
+                Guidelines
+            </a>
+
+            <a href="contact.html">
+                <i class="fa-solid fa-envelope"></i>
+                Contact
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- Process Bar -->
+
+    <div class="process">
+
+        <div class="step active">
+            <div class="circle">1</div>
+            <span>Application</span>
+        </div>
+
+        <div class="line active-line"></div>
+
+        <div class="step active">
+            <div class="circle">2</div>
+            <span>Family Details</span>
+        </div>
+
+        <div class="line active-line"></div>
+
+        <div class="step active">
+            <div class="circle">3</div>
+            <span>Documents</span>
+        </div>
+
+        <div class="line"></div>
+
+        <div class="step">
+            <div class="circle">4</div>
+            <span>Review</span>
+        </div>
+
+        <div class="line"></div>
+
+        <div class="step">
+            <div class="circle">5</div>
+            <span>Complete</span>
+        </div>
+
+    </div>
+
+
+    <!-- Page Heading -->
+
+    <div class="box">
+
+        <h1>Ration Card Documents</h1>
+
+        <span>
+            Upload the required documents for your ration card application.
+        </span>
+
+    </div>
+
+
+    <!-- Main Boxes -->
+
+    <form id="raForm3">
+
+        <div class="boxes">
+
+
+            <!-- Left Box -->
+
+            <div class="container">
+
+                <h2>Required Documents</h2>
+
+                <label for="identityProof">
+                    Proof of Identity
+                </label>
+
+                <select id="identityProof" required>
+
+                    <option value="">
+                        Select Identity Proof
+                    </option>
+
+                    <option value="Aadhaar Card">
+                        Aadhaar Card
+                    </option>
+
+                    <option value="Voter ID">
+                        Voter ID
+                    </option>
+
+                    <option value="Passport">
+                        Passport
+                    </option>
+
+                    <option value="Driving Licence">
+                        Driving Licence
+                    </option>
+
+                </select>
+
+
+                <label for="addressProof">
+                    Proof of Address
+                </label>
+
+                <select id="addressProof" required>
+
+                    <option value="">
+                        Select Address Proof
+                    </option>
+
+                    <option value="Aadhaar Card">
+                        Aadhaar Card
+                    </option>
+
+                    <option value="Voter ID">
+                        Voter ID
+                    </option>
+
+                    <option value="Passport">
+                        Passport
+                    </option>
+
+                    <option value="Electricity Bill">
+                        Electricity Bill
+                    </option>
+
+                    <option value="Bank Statement">
+                        Bank Statement
+                    </option>
+
+                    <option value="Driving Licence">
+                        Driving Licence
+                    </option>
+
+                </select>
+
+
+                <label for="familyProof">
+                    Family / Relationship Proof
+                </label>
+
+                <select id="familyProof" required>
+
+                    <option value="">
+                        Select Document
+                    </option>
+
+                    <option value="Birth Certificate">
+                        Birth Certificate
+                    </option>
+
+                    <option value="Marriage Certificate">
+                        Marriage Certificate
+                    </option>
+
+                    <option value="Family Register">
+                        Family Register
+                    </option>
+
+                    <option value="Other">
+                        Other Valid Document
+                    </option>
+
+                </select>
+
+
+                <label for="incomeProof">
+                    Income Proof
+                </label>
+
+                <select id="incomeProof" required>
+
+                    <option value="">
+                        Select Income Proof
+                    </option>
+
+                    <option value="Income Certificate">
+                        Income Certificate
+                    </option>
+
+                    <option value="Salary Slip">
+                        Salary Slip
+                    </option>
+
+                    <option value="Other">
+                        Other Valid Document
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Right Box -->
+
+            <div class="container">
+
+                <h2>Document Upload</h2>
+
+
+                <label for="identityFile">
+                    Upload Identity Proof
+                </label>
+
+                <input
+                    type="file"
+                    id="identityFile"
+                    accept=".pdf,.jpg,.jpeg,.png"
+                    required
+                >
+
+
+                <label for="addressFile">
+                    Upload Address Proof
+                </label>
+
+                <input
+                    type="file"
+                    id="addressFile"
+                    accept=".pdf,.jpg,.jpeg,.png"
+                    required
+                >
+
+
+                <label for="familyFile">
+                    Upload Family / Relationship Proof
+                </label>
+
+                <input
+                    type="file"
+                    id="familyFile"
+                    accept=".pdf,.jpg,.jpeg,.png"
+                    required
+                >
+
+
+                <label for="incomeFile">
+                    Upload Income Proof
+                </label>
+
+                <input
+                    type="file"
+                    id="incomeFile"
+                    accept=".pdf,.jpg,.jpeg,.png"
+                    required
+                >
+
+
+                <label for="photo">
+                    Upload Applicant Photograph
+                </label>
+
+                <input
+                    type="file"
+                    id="photo"
+                    accept=".jpg,.jpeg,.png"
+                    required
+                >
+
+
+                <div class="declaration">
+
+                    <input
+                        type="checkbox"
+                        id="declaration"
+                    >
+
+                    <label for="declaration">
+                        I declare that the information and documents
+                        provided by me are true and correct.
+                    </label>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Buttons -->
+
+        <div class="button-container">
+
+            <button
+                type="button"
+                class="previous-button"
+                onclick="window.location.href='ra2.html'">
+                Previous
+            </button>
+
+            <button
+                type="submit"
+                class="next-button">
+                Next
+            </button>
+
+        </div>
+
+    </form>
+
+
+    <!-- JavaScript -->
+
+    <script>
+
+        const form = document.getElementById("raForm3");
+
+        form.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+
+            const identityProof =
+                document.getElementById("identityProof").value;
+
+            const addressProof =
+                document.getElementById("addressProof").value;
+
+            const familyProof =
+                document.getElementById("familyProof").value;
+
+            const incomeProof =
+                document.getElementById("incomeProof").value;
+
+
+            const identityFile =
+                document.getElementById("identityFile").files.length;
+
+            const addressFile =
+                document.getElementById("addressFile").files.length;
+
+            const familyFile =
+                document.getElementById("familyFile").files.length;
+
+            const incomeFile =
+                document.getElementById("incomeFile").files.length;
+
+            const photo =
+                document.getElementById("photo").files.length;
+
+
+            const declaration =
+                document.getElementById("declaration").checked;
+
+
+            if (identityProof === "") {
+
+                alert("Please select your identity proof.");
+                return;
+
+            }
+
+
+            if (addressProof === "") {
+
+                alert("Please select your address proof.");
+                return;
+
+            }
+
+
+            if (familyProof === "") {
+
+                alert("Please select your family / relationship proof.");
+                return;
+
+            }
+
+
+            if (incomeProof === "") {
+
+                alert("Please select your income proof.");
+                return;
+
+            }
+
+
+            if (identityFile === 0) {
+
+                alert("Please upload your identity proof.");
+                return;
+
+            }
+
+
+            if (addressFile === 0) {
+
+                alert("Please upload your address proof.");
+                return;
+
+            }
+
+
+            if (familyFile === 0) {
+
+                alert("Please upload your family / relationship proof.");
+                return;
+
+            }
+
+
+            if (incomeFile === 0) {
+
+                alert("Please upload your income proof.");
+                return;
+
+            }
+
+
+            if (photo === 0) {
+
+                alert("Please upload your photograph.");
+                return;
+
+            }
+
+
+            if (!declaration) {
+
+                alert("Please accept the declaration.");
+                return;
+
+            }
+
+
+            window.location.href = "ra4.html";
+
+        });
+
+    </script>
+
+</body>
+
+</html>

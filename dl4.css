@@ -1,0 +1,545 @@
+body {
+    margin: 0;
+
+    background-image: url("images/img.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    font-family: Arial, sans-serif;
+}
+
+
+/* Header */
+
+.header-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    width: 100%;
+    min-height: 128px;
+    height: auto;
+
+    padding: 10px 30px;
+    box-sizing: border-box;
+}
+
+.logo {
+    width: 100%;
+    max-width: 100px;
+    height: auto;
+    object-fit: contain;
+}
+
+.site-title h1 {
+    font-size: 28px;
+    color: #2F4F46;
+    margin: 0;
+}
+
+.site-title p {
+    font-size: 16px;
+    color: #2F4F46;
+    margin: 8px 0;
+}
+
+.site-title span {
+    font-size: 14px;
+    color: #2F4F46;
+}
+
+
+/* Navigation */
+
+.navigation {
+    border: 2px solid black;
+
+    width: 100%;
+    min-height: 110px;
+    height: auto;
+
+    border-radius: 20px;
+
+    background-color: #2F4F46;
+
+    margin-top: 14px;
+}
+
+.text1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 176px;
+
+    width: 100%;
+
+    padding: 36px;
+
+    box-sizing: border-box;
+}
+
+.text1 a {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    text-decoration: none;
+
+    color: rgb(239, 237, 237);
+
+    font-size: 20px;
+}
+
+.text1 a i {
+    font-size: 20px;
+}
+
+.text1 a:hover {
+    color: #D5E1D8;
+}
+
+
+/* Process Bar */
+
+.process {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 25px 20px;
+
+    width: 100%;
+
+    box-sizing: border-box;
+}
+
+.step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 8px;
+
+    color: #555;
+
+    text-align: center;
+}
+
+.circle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 40px;
+    height: 40px;
+
+    border: 2px solid #2F4F46;
+    border-radius: 50%;
+
+    background-color: white;
+
+    color: #2F4F46;
+
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.step.active .circle {
+    background-color: #2F4F46;
+    color: white;
+}
+
+.step span {
+    font-size: 15px;
+}
+
+.line {
+    width: 70px;
+    height: 3px;
+
+    background-color: #b7c7bd;
+}
+
+.active-line {
+    background-color: #2F4F46;
+}
+
+
+/* Heading */
+
+.heading {
+    text-align: center;
+
+    margin-top: 25px;
+}
+
+.heading h1 {
+    color: #2F4F46;
+
+    font-size: 32px;
+
+    margin-bottom: 8px;
+}
+
+.heading p {
+    color: #2F4F46;
+
+    font-size: 19px;
+
+    margin-top: 0;
+}
+
+
+/* Boxes */
+
+.boxes {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 653px));
+
+    gap: 50px;
+
+    justify-content: center;
+
+    margin-top: 45px;
+
+    padding: 0 30px;
+
+    box-sizing: border-box;
+}
+
+.box {
+    width: 100%;
+
+    min-height: 600px;
+
+    padding: 30px;
+
+    box-sizing: border-box;
+
+    border: 2px solid black;
+
+    border-radius: 20px;
+
+    background-color: white;
+}
+
+.box h2 {
+    text-align: center;
+
+    color: #2F4F46;
+
+    font-size: 28px;
+
+    margin-top: 5px;
+
+    margin-bottom: 30px;
+}
+
+
+/* Review Sections */
+
+.review-section {
+    margin-bottom: 25px;
+
+    padding: 15px;
+
+    border: 1px solid #b7c7bd;
+
+    border-radius: 15px;
+
+    background-color: #f8faf8;
+}
+
+.review-section h3 {
+    color: #2F4F46;
+
+    font-size: 22px;
+
+    margin-top: 0;
+
+    margin-bottom: 10px;
+}
+
+.review-section p {
+    font-size: 18px;
+
+    line-height: 1.6;
+
+    margin: 0;
+}
+
+
+/* Important Notice */
+
+.notice {
+    border-left: 5px solid #2F4F46;
+}
+
+.notice strong {
+    color: #2F4F46;
+
+    font-size: 19px;
+}
+
+
+/* Declaration */
+
+.declaration-text {
+    font-size: 19px;
+
+    line-height: 1.7;
+
+    text-align: justify;
+
+    margin-bottom: 20px;
+}
+
+
+/* Checkbox */
+
+.checkbox-container {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 12px;
+
+    margin-top: 30px;
+
+    padding: 18px;
+
+    border: 2px solid #2F4F46;
+
+    border-radius: 15px;
+
+    background-color: #f8faf8;
+}
+
+.checkbox-container input {
+    width: 22px;
+    height: 22px;
+
+    margin-top: 3px;
+
+    cursor: pointer;
+}
+
+.checkbox-container label {
+    font-size: 18px;
+
+    line-height: 1.5;
+
+    cursor: pointer;
+}
+
+
+/* Before Submission */
+
+.final-info {
+    margin-top: 30px;
+}
+
+.final-info h3 {
+    color: #2F4F46;
+
+    font-size: 22px;
+}
+
+.final-info ul {
+    font-size: 18px;
+
+    line-height: 1.8;
+
+    padding-left: 25px;
+}
+
+
+/* Buttons */
+
+.button-container {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 25px;
+
+    margin-top: 40px;
+
+    margin-bottom: 50px;
+}
+
+.previous-button,
+.next-button {
+    width: 240px;
+
+    height: 62px;
+
+    border: none;
+
+    border-radius: 16px;
+
+    font-size: 22px;
+
+    cursor: pointer;
+}
+
+.previous-button {
+    background-color: #777;
+
+    color: white;
+}
+
+.next-button {
+    background-color: #2F4F46;
+
+    color: white;
+}
+
+.previous-button:hover,
+.next-button:hover {
+    opacity: 0.9;
+}
+
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+
+    .boxes {
+        grid-template-columns: 1fr;
+
+        max-width: 700px;
+
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .text1 {
+        gap: 40px;
+    }
+
+    .line {
+        width: 40px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .header-container {
+        padding: 10px 15px;
+    }
+
+    .logo {
+        max-width: 65px;
+    }
+
+    .site-title h1 {
+        font-size: 19px;
+    }
+
+    .site-title p {
+        font-size: 12px;
+    }
+
+    .site-title span {
+        font-size: 11px;
+    }
+
+
+    .text1 {
+        gap: 20px;
+
+        padding: 20px 10px;
+    }
+
+    .text1 a {
+        font-size: 16px;
+    }
+
+    .text1 a i {
+        font-size: 16px;
+    }
+
+
+    .process {
+        gap: 5px;
+
+        padding: 20px 5px;
+    }
+
+    .circle {
+        width: 32px;
+        height: 32px;
+
+        font-size: 14px;
+    }
+
+    .step span {
+        font-size: 11px;
+    }
+
+    .line {
+        width: 20px;
+    }
+
+
+    .heading h1 {
+        font-size: 26px;
+    }
+
+    .heading p {
+        font-size: 16px;
+    }
+
+
+    .boxes {
+        padding: 0 15px;
+
+        margin-top: 30px;
+    }
+
+    .box {
+        padding: 20px;
+
+        min-height: auto;
+    }
+
+    .box h2 {
+        font-size: 24px;
+    }
+
+    .review-section p,
+    .declaration-text {
+        font-size: 16px;
+    }
+
+    .checkbox-container label {
+        font-size: 16px;
+    }
+
+
+    .button-container {
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+    .previous-button,
+    .next-button {
+        width: 90%;
+
+        font-size: 20px;
+    }
+
+}

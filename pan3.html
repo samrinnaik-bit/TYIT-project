@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PAN Card - Documents & Verification</title>
+
+    <link rel="stylesheet" href="pan3.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header class="header-container">
+
+        <img src="logo.png" class="logo" alt="Government Logo">
+
+        <div class="site-title">
+
+            <h1>Government Service Portal</h1>
+
+            <p>A Simple and Secure Digital Service Platform</p>
+
+            <span>सत्यमेव जयते</span>
+
+        </div>
+
+    </header>
+
+
+    <!-- Navigation -->
+
+    <nav class="navigation">
+
+        <div class="text1">
+
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+                Home
+            </a>
+
+            <a href="about.html">
+                <i class="fa-solid fa-circle-info"></i>
+                About
+            </a>
+
+            <a href="service.html">
+                <i class="fa-solid fa-landmark"></i>
+                Services
+            </a>
+
+            <a href="complaint-category.html">
+                <i class="fa-solid fa-file-circle-exclamation"></i>
+                Complaints
+            </a>
+
+            <a href="guideline.html">
+                <i class="fa-solid fa-book-open"></i>
+                Guidelines
+            </a>
+
+            <a href="contact.html">
+                <i class="fa-solid fa-envelope"></i>
+                Contact
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Process Bar -->
+
+    <div class="container1">
+
+        <div class="process">
+
+            <div class="step">
+
+                <div class="circle">1</div>
+
+                <span>Application</span>
+
+            </div>
+
+
+            <div class="line"></div>
+
+
+            <div class="step">
+
+                <div class="circle">2</div>
+
+                <span>Additional Details</span>
+
+            </div>
+
+
+            <div class="line"></div>
+
+
+            <div class="step active">
+
+                <div class="circle">3</div>
+
+                <span>Approval</span>
+
+            </div>
+
+
+            <div class="line"></div>
+
+
+            <div class="step">
+
+                <div class="circle">4</div>
+
+                <span>Complete</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Heading -->
+
+    <div class="page-heading">
+
+        <h1>Documents & Verification</h1>
+
+        <p>Upload valid documents and verify your application details.</p>
+
+    </div>
+
+
+    <!-- Form -->
+
+    <form id="panForm3">
+
+        <div class="boxes">
+
+
+            <!-- LEFT BOX -->
+
+            <div class="box">
+
+                <h2>Document Details</h2>
+
+                <p class="instruction">
+                    Select the document type and enter the document number.
+                </p>
+
+
+                <!-- Identity Proof -->
+
+                <label for="identityProof">
+                    Proof of Identity:
+                </label>
+
+                <select
+                    id="identityProof"
+                    name="identityProof"
+                    required>
+
+                    <option value="">
+                        Select identity proof
+                    </option>
+
+                    <option value="Aadhaar Card">
+                        Aadhaar Card
+                    </option>
+
+                    <option value="Passport">
+                        Indian Passport
+                    </option>
+
+                    <option value="Driving Licence">
+                        Driving Licence
+                    </option>
+
+                    <option value="Voter ID">
+                        Voter ID
+                    </option>
+
+                </select>
+
+
+                <label for="identityNumber">
+                    Identity Document Number:
+                </label>
+
+                <input
+                    type="text"
+                    id="identityNumber"
+                    name="identityNumber"
+                    placeholder="Enter document number"
+                    required>
+
+
+                <!-- Address Proof -->
+
+                <label for="addressProof">
+                    Proof of Address:
+                </label>
+
+                <select
+                    id="addressProof"
+                    name="addressProof"
+                    required>
+
+                    <option value="">
+                        Select address proof
+                    </option>
+
+                    <option value="Aadhaar Card">
+                        Aadhaar Card
+                    </option>
+
+                    <option value="Passport">
+                        Indian Passport
+                    </option>
+
+                    <option value="Driving Licence">
+                        Driving Licence
+                    </option>
+
+                    <option value="Voter ID">
+                        Voter ID
+                    </option>
+
+                    <option value="Electricity Bill">
+                        Electricity Bill
+                    </option>
+
+                </select>
+
+
+                <label for="addressNumber">
+                    Address Document Number:
+                </label>
+
+                <input
+                    type="text"
+                    id="addressNumber"
+                    name="addressNumber"
+                    placeholder="Enter document number"
+                    required>
+
+
+                <!-- Date of Birth Proof -->
+
+                <label for="dobProof">
+                    Proof of Date of Birth:
+                </label>
+
+                <select
+                    id="dobProof"
+                    name="dobProof"
+                    required>
+
+                    <option value="">
+                        Select date of birth proof
+                    </option>
+
+                    <option value="Passport">
+                        Indian Passport
+                    </option>
+
+                    <option value="Driving Licence">
+                        Driving Licence
+                    </option>
+
+                    <option value="Voter ID">
+                        Voter ID
+                    </option>
+
+                    <option value="Birth Certificate">
+                        Birth Certificate
+                    </option>
+
+                </select>
+
+
+                <label for="dobNumber">
+                    Date of Birth Document Number:
+                </label>
+
+                <input
+                    type="text"
+                    id="dobNumber"
+                    name="dobNumber"
+                    placeholder="Enter document number"
+                    required>
+
+            </div>
+
+
+            <!-- RIGHT BOX -->
+
+            <div class="box">
+
+                <h2>Upload & Verification</h2>
+
+                <p class="instruction">
+                    Upload clear and valid copies of your supporting documents.
+                </p>
+
+
+                <!-- Identity Upload -->
+
+                <label for="identityFile">
+                    Upload Identity Proof:
+                </label>
+
+                <input
+                    type="file"
+                    id="identityFile"
+                    name="identityFile"
+                    accept=".pdf,.jpg,.jpeg,.png"
+                    required>
+
+
+                <!-- Address Upload -->
+
+                <label for="addressFile">
+                    Upload Address Proof:
+                </label>
+
+                <input
+                    type="file"
+                    id="addressFile"
+                    name="addressFile"
+                    accept=".pdf,.jpg,.jpeg,.png"
+                    required>
+
+
+                <!-- DOB Upload -->
+
+                <label for="dobFile">
+                    Upload Date of Birth Proof:
+                </label>
+
+                <input
+                    type="file"
+                    id="dobFile"
+                    name="dobFile"
+                    accept=".pdf,.jpg,.jpeg,.png"
+                    required>
+
+
+                <!-- Signature -->
+
+                <label for="signatureFile">
+                    Upload Signature:
+                </label>
+
+                <input
+                    type="file"
+                    id="signatureFile"
+                    name="signatureFile"
+                    accept=".jpg,.jpeg,.png"
+                    required>
+
+
+                <!-- Declaration -->
+
+                <div class="declaration">
+
+                    <label>
+
+                        <input
+                            type="checkbox"
+                            id="declaration"
+                            name="declaration"
+                            required>
+
+                        I declare that the information and documents
+                        provided by me are true and correct.
+
+                    </label>
+
+                </div>
+
+
+                <!-- Place -->
+
+                <label for="place">
+                    Place:
+                </label>
+
+                <input
+                    type="text"
+                    id="place"
+                    name="place"
+                    placeholder="Enter place"
+                    required>
+
+
+                <!-- Date -->
+
+                <label for="applicationDate">
+                    Date:
+                </label>
+
+                <input
+                    type="date"
+                    id="applicationDate"
+                    name="applicationDate"
+                    required>
+
+            </div>
+
+        </div>
+
+
+        <!-- Buttons -->
+
+        <div class="button-container">
+
+            <button
+                type="button"
+                class="previous-button"
+                onclick="window.location.href='pan2.html'">
+
+                Previous
+
+            </button>
+
+
+            <button
+                type="submit"
+                class="next-button"
+              >
+
+               Next
+
+            </button>
+
+        </div>
+
+    </form>
+
+
+    <script src="pan3.js"></script>
+
+</body>
+
+</html>

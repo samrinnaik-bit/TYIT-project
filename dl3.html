@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Driving Licence - Documents</title>
+
+    <link rel="stylesheet" href="dl3.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header-container">
+
+        <img src="logo.png" alt="Government Logo" class="logo">
+
+        <div class="site-title">
+            <h1>Government Service Portal</h1>
+            <p>A Simple and Secure Digital Service Platform</p>
+            <span>सत्यमेव जयते</span>
+        </div>
+
+    </header>
+
+
+    <!-- NAVIGATION -->
+
+    <nav class="navigation">
+
+        <div class="text1">
+
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+                Home
+            </a>
+
+            <a href="about.html">
+                <i class="fa-solid fa-circle-info"></i>
+                About
+            </a>
+
+            <a href="service.html">
+                <i class="fa-solid fa-landmark"></i>
+                Services
+            </a>
+
+            <a href="complaint-category.html">
+                <i class="fa-solid fa-file-circle-exclamation"></i>
+                Complaints
+            </a>
+
+            <a href="guideline.html">
+                <i class="fa-solid fa-book-open"></i>
+                Guidelines
+            </a>
+
+            <a href="contact.html">
+                <i class="fa-solid fa-envelope"></i>
+                Contact
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- PROCESS BAR -->
+
+    <div class="container1">
+
+        <div class="process">
+
+            <div class="step active">
+                <div class="circle">1</div>
+                <span>Application</span>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="step active">
+                <div class="circle">2</div>
+                <span>Licence Details</span>
+            </div>
+
+            <div class="line active-line"></div>
+
+            <div class="step active">
+                <div class="circle">3</div>
+                <span>Documents</span>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="step">
+                <div class="circle">4</div>
+                <span>Review</span>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="step">
+                <div class="circle">5</div>
+                <span>Complete</span>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- PAGE HEADING -->
+
+    <div class="heading">
+
+        <h1>Documents & Verification</h1>
+
+        <p>
+            Upload the required documents and verify your information before proceeding.
+        </p>
+
+    </div>
+
+
+    <!-- FORM -->
+
+    <form id="dlForm3">
+
+        <div class="boxes">
+
+
+            <!-- LEFT BOX -->
+
+            <div class="box">
+
+                <h2>Required Documents</h2>
+
+
+                <label for="ageProof">
+                    Proof of Age
+                </label>
+
+                <select id="ageProof" name="ageProof" required>
+
+                    <option value="">Select Document</option>
+
+                    <option value="aadhaar">
+                        Aadhaar Card
+                    </option>
+
+                    <option value="passport">
+                        Passport
+                    </option>
+
+                    <option value="birth">
+                        Birth Certificate
+                    </option>
+
+                    <option value="school">
+                        School Certificate
+                    </option>
+
+                </select>
+
+
+                <label for="addressProof">
+                    Proof of Address
+                </label>
+
+                <select id="addressProof" name="addressProof" required>
+
+                    <option value="">Select Document</option>
+
+                    <option value="aadhaar">
+                        Aadhaar Card
+                    </option>
+
+                    <option value="passport">
+                        Passport
+                    </option>
+
+                    <option value="voter">
+                        Voter ID
+                    </option>
+
+                    <option value="utility">
+                        Utility Bill
+                    </option>
+
+                </select>
+
+
+                <label for="identityProof">
+                    Identity Proof
+                </label>
+
+                <select id="identityProof" name="identityProof" required>
+
+                    <option value="">Select Document</option>
+
+                    <option value="aadhaar">
+                        Aadhaar Card
+                    </option>
+
+                    <option value="passport">
+                        Passport
+                    </option>
+
+                    <option value="voter">
+                        Voter ID
+                    </option>
+
+                    <option value="other">
+                        Other Valid Identity Proof
+                    </option>
+
+                </select>
+
+
+                <label for="llNumber">
+                    Learner's Licence Number
+                </label>
+
+                <input
+                    type="text"
+                    id="llNumber"
+                    name="llNumber"
+                    placeholder="Enter Learner's Licence Number">
+
+
+                <p class="note">
+                    Learner's Licence details are required where applicable
+                    for the Driving Licence application.
+                </p>
+
+            </div>
+
+
+            <!-- RIGHT BOX -->
+
+            <div class="box">
+
+                <h2>Document Upload & Declaration</h2>
+
+
+                <label for="ageFile">
+                    Upload Age Proof
+                </label>
+
+                <input
+                    type="file"
+                    id="ageFile"
+                    name="ageFile"
+                    accept=".pdf,.jpg,.jpeg,.png"
+                    required>
+
+
+                <label for="addressFile">
+                    Upload Address Proof
+                </label>
+
+                <input
+                    type="file"
+                    id="addressFile"
+                    name="addressFile"
+                    accept=".pdf,.jpg,.jpeg,.png"
+                    required>
+
+
+                <label for="identityFile">
+                    Upload Identity Proof
+                </label>
+
+                <input
+                    type="file"
+                    id="identityFile"
+                    name="identityFile"
+                    accept=".pdf,.jpg,.jpeg,.png"
+                    required>
+
+
+                <label for="medicalFile">
+                    Medical Certificate
+                    <span class="optional">(if applicable)</span>
+                </label>
+
+                <input
+                    type="file"
+                    id="medicalFile"
+                    name="medicalFile"
+                    accept=".pdf,.jpg,.jpeg,.png">
+
+
+                <div class="declaration">
+
+                    <input
+                        type="checkbox"
+                        id="declaration"
+                        name="declaration"
+                        required>
+
+                    <label for="declaration">
+                        I declare that the information and documents
+                        provided by me are true and correct.
+                    </label>
+
+                </div>
+
+
+                <p class="note">
+                    Upload clear and valid documents in PDF, JPG, JPEG or PNG format.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- BUTTONS -->
+
+        <div class="button-container">
+
+            <button
+                type="button"
+                class="previous-button"
+                onclick="window.location.href='dl2.html'">
+
+                Previous
+
+            </button>
+
+
+            <button
+                type="submit"
+                class="next-button">
+
+                Next
+
+            </button>
+
+        </div>
+
+    </form>
+
+
+    <script>
+
+        document.getElementById("dlForm3").addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            window.location.href = "dl4.html";
+
+        });
+
+    </script>
+
+</body>
+
+</html>

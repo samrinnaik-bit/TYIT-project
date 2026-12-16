@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complaint Registration</title>
+    <link rel="stylesheet" href="required.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <div class="header-container">
+        <img src="logo.png" alt="Government Service Portal Logo" class="logo">
+        <div class="site-title">
+            <h1>Government Service Portal</h1>
+            <p>A Simple and Secure Digital Service Platform</p>
+            <span>सत्यमेव जयते</span>
+        </div>
+    </div>
+    <div class="navigation">
+        <nav>
+            <div class="text1">
+                <a href="index.html">
+                    <i class="fa-solid fa-house"></i>
+                    Home
+                </a>
+                <a href="about.html">
+                    <i class="fa-solid fa-circle-info"></i>
+                    About
+                </a>
+                <a href="service.html">
+                    <i class="fa-solid fa-landmark"></i>
+                    Services
+                </a>
+                <a href="complaint-category.html">
+                    <i class="fa-solid fa-file-circle-exclamation"></i>
+                    Complaints
+                </a>
+                <a href="guideline.html">
+                    <i class="fa-solid fa-book-open"></i>
+                    Guidelines
+                </a>
+                <a href="contact.html">
+                    <i class="fa-solid fa-envelope"></i>
+                    Contact
+                </a>
+            </div>
+        </nav>
+    </div>
+    <div class="box">
+        <h1 id="catTitle">File a Complaint</h1>
+        <span>Register your complaint easily by following a few steps!</span>
+    </div>
+    <div class="boxes">
+        <div class="container">
+            <h1>About This Complaint</h1>
+            <span id="catAbout"></span>
+        </div>
+        <div class="container1">
+            <h1>Details You Should Keep Ready</h1>
+            <ol>
+                <li>Your full name, mobile number and email address.</li>
+                <li>A clear description of the problem and when it started.</li>
+                <li>Exact location of the problem (area, street, landmark, pincode).</li>
+                <li>Photo or document as proof (JPG, PNG or PDF, up to 5 files).</li>
+            </ol>
+        </div>
+        <div class="container2">
+            <h1>Common Issues in This Category</h1>
+            <ol id="issueList"></ol>
+        </div>
+        <div class="container3">
+            <h1>Important Notice</h1>
+            <ol>
+                <li>Provide only true and correct information.</li>
+                <li>Do not file duplicate complaints for the same problem.</li>
+                <li>Keep your complaint ID safe to check the status later.</li>
+                <li>For emergencies, contact the local emergency helpline directly.</li>
+            </ol>
+            <h2>Use only the official Government Service Portal to file complaints.
+                False or misleading complaints may be rejected.</h2>
+        </div>
+    </div>
+    <div class="button-container">
+        <button class="my-button" onclick="window.location.href='complaint-form.html'">proceed</button>
+    </div>
+    <script src="complaint.js"></script>
+</body>
+</html>
